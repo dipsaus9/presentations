@@ -1,10 +1,10 @@
 ---
 id: TALK-1
 title: 'Scaffold the pnpm monorepo for talks, shared packages and research'
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-11 14:45'
-updated_date: '2026-12-11 14:51'
+updated_date: '2026-12-11 15:04'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -20,6 +20,17 @@ references:
   - talks/README.md
   - knowledge/README.md
   - docs/decisions/0001-repository-layout.md
+modified_files:
+  - .gitignore
+  - .nvmrc
+  - README.md
+  - docs/decisions/0001-repository-layout.md
+  - knowledge/README.md
+  - package.json
+  - packages/README.md
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
+  - talks/README.md
 type: task
 ordinal: 1000
 ---
@@ -118,3 +129,18 @@ test_plan:
 - [x] #6 The root README.md explains the layout and the talk lifecycle from interview to research, planning, slides and optional PDF export
 - [x] #7 Running pnpm install at the root of a clean clone completes without error and writes pnpm-lock.yaml
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-11 15:04 UTC
+- Criteria met: 7 of 7 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 25,473 of 800,000 tokens
+- Runs: 1; resumes: 0
+- Parks: none
+- Grants: none
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
