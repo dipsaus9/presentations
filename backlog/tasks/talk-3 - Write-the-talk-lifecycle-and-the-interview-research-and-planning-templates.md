@@ -1,10 +1,10 @@
 ---
 id: TALK-3
 title: 'Write the talk lifecycle and the interview, research and planning templates'
-status: Ready
+status: In Progress
 assignee: []
 created_date: '2026-12-11 14:54'
-updated_date: '2026-12-11 14:54'
+updated_date: '2026-12-11 15:09'
 labels:
   - 'tier:M'
   - 'role:developer'
