@@ -12,6 +12,8 @@ A pnpm monorepo for conference talks. Requires the Node version in `.nvmrc` and 
 
 ## Talk lifecycle
 
+Each step is described in [docs/process.md](docs/process.md), with templates in `docs/templates/`.
+
 1. Interview session.
 2. Research written down in `talks/<slug>/research/` (or `knowledge/`).
 3. Planning session, written to `planning.md`.
