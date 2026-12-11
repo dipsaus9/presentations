@@ -1,10 +1,10 @@
 ---
 id: TALK-4
 title: Write the style guide and three audience profiles
-status: Ready
+status: In Progress
 assignee: []
 created_date: '2026-12-11 14:55'
-updated_date: '2026-12-11 14:55'
+updated_date: '2026-12-11 15:09'
 labels:
   - 'tier:M'
   - 'role:developer'
