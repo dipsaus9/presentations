@@ -1,10 +1,10 @@
 ---
 id: TALK-3
 title: 'Write the talk lifecycle and the interview, research and planning templates'
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-11 14:54'
-updated_date: '2026-12-11 15:10'
+updated_date: '2026-12-11 15:28'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -20,6 +20,15 @@ references:
   - talks/README.md
   - knowledge/README.md
   - README.md
+modified_files:
+  - README.md
+  - docs/process.md
+  - docs/templates/interview.md
+  - docs/templates/knowledge-topic.md
+  - docs/templates/planning.md
+  - docs/templates/research-note.md
+  - knowledge/README.md
+  - talks/README.md
 type: docs
 ordinal: 3000
 ---
@@ -131,3 +140,18 @@ test_plan:
 - [x] #6 talks/README.md and knowledge/README.md link to docs/process.md and to the template each folder uses
 - [x] #7 No template contains syntax of a specific slide framework
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-11 15:28 UTC
+- Criteria met: 7 of 7 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 22,758 of 800,000 tokens
+- Runs: 1; resumes: 0
+- Parks: none
+- Grants: none
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
