@@ -8,6 +8,7 @@ A pnpm monorepo for conference talks. Requires the Node version in `.nvmrc` and 
 - `talks/<kebab-slug>/`: one workspace package per talk: `research/`, `planning.md`, slides source, `assets/`.
 - `knowledge/<topic>.md`: research shared between talks; talks link to it instead of copying.
 - `docs/decisions/`: decision records, starting with [0001](docs/decisions/0001-repository-layout.md).
+- `docs/style/`: the style guide and the audience profiles a talk names.
 
 ## Talk lifecycle
 
