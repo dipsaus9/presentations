@@ -1,10 +1,10 @@
 ---
 id: TALK-2
 title: 'Spike: compare Slidev and reveal.js on one demo deck'
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-11 14:50'
-updated_date: '2026-12-11 15:21'
+updated_date: '2026-12-11 15:42'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -20,6 +20,29 @@ references:
   - spikes/revealjs/package.json
   - spikes/revealjs/index.html
   - docs/decisions/0002-slide-framework.md
+modified_files:
+  - .gitignore
+  - docs/decisions/0002-slide-framework.md
+  - package.json
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
+  - spikes/MEDIA.md
+  - spikes/revealjs/export-pdf.mjs
+  - spikes/revealjs/index.html
+  - spikes/revealjs/main.js
+  - spikes/revealjs/package.json
+  - spikes/revealjs/public/clip.mp3
+  - spikes/revealjs/public/clip.webm
+  - spikes/revealjs/public/photo.svg
+  - spikes/revealjs/styles.css
+  - spikes/slidev/package.json
+  - spikes/slidev/public/clip.mp3
+  - spikes/slidev/public/clip.webm
+  - spikes/slidev/public/photo.svg
+  - spikes/slidev/slides.md
+  - spikes/slidev/styles/index.css
+  - spikes/tokens/package.json
+  - spikes/tokens/tokens.css
 type: spike
 ordinal: 2000
 ---
@@ -118,3 +141,18 @@ unknowns: []
 - [x] #8 docs/decisions/0002-slide-framework.md, with status Proposed, scores both frameworks on code highlight and zoom, code transitions, live coding, audio and video, transition smoothness, theming across the monorepo, PDF export, authoring effort and project health
 - [x] #9 The ADR lists each gap and workaround found per framework and ends with one recommended framework and its reasons
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-11 15:42 UTC
+- Criteria met: 9 of 9 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 94,770 of 800,000 tokens
+- Runs: 1; resumes: 0
+- Parks: none
+- Grants: none
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
