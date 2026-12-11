@@ -1,10 +1,10 @@
 ---
 id: TALK-2
 title: 'Spike: compare Slidev and reveal.js on one demo deck'
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-11 14:50'
-updated_date: '2026-12-11 15:09'
+updated_date: '2026-12-11 15:21'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -108,13 +108,13 @@ unknowns: []
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 spikes/slidev and spikes/revealjs each hold the seven-slide demo deck described in the context, and each starts with one pnpm script run from the repository root
-- [ ] #2 In each deck, the code slide steps through three highlighted line ranges on click and then zooms into one region of the code
-- [ ] #3 In each deck, the code transition slide animates between two versions of the same function with unchanged lines staying in place, or the ADR states it could not be done
-- [ ] #4 In each deck, the live-coding slide runs code edited during the talk and shows its output on the slide, or the ADR states it could not be done and the workaround it would need
-- [ ] #5 In each deck, an audio clip and a video each play on click and a full-bleed image shows with its caption
-- [ ] #6 Both decks take colors and fonts from the shared spikes/tokens package, and each deck overrides one token in its own folder
-- [ ] #7 Each deck exports to a PDF with one pnpm command, and the PDF holds every slide with its code readable
-- [ ] #8 docs/decisions/0002-slide-framework.md, with status Proposed, scores both frameworks on code highlight and zoom, code transitions, live coding, audio and video, transition smoothness, theming across the monorepo, PDF export, authoring effort and project health
-- [ ] #9 The ADR lists each gap and workaround found per framework and ends with one recommended framework and its reasons
+- [x] #1 spikes/slidev and spikes/revealjs each hold the seven-slide demo deck described in the context, and each starts with one pnpm script run from the repository root
+- [x] #2 In each deck, the code slide steps through three highlighted line ranges on click and then zooms into one region of the code
+- [x] #3 In each deck, the code transition slide animates between two versions of the same function with unchanged lines staying in place, or the ADR states it could not be done
+- [x] #4 In each deck, the live-coding slide runs code edited during the talk and shows its output on the slide, or the ADR states it could not be done and the workaround it would need
+- [x] #5 In each deck, an audio clip and a video each play on click and a full-bleed image shows with its caption
+- [x] #6 Both decks take colors and fonts from the shared spikes/tokens package, and each deck overrides one token in its own folder
+- [x] #7 Each deck exports to a PDF with one pnpm command, and the PDF holds every slide with its code readable
+- [x] #8 docs/decisions/0002-slide-framework.md, with status Proposed, scores both frameworks on code highlight and zoom, code transitions, live coding, audio and video, transition smoothness, theming across the monorepo, PDF export, authoring effort and project health
+- [x] #9 The ADR lists each gap and workaround found per framework and ends with one recommended framework and its reasons
 <!-- AC:END -->
