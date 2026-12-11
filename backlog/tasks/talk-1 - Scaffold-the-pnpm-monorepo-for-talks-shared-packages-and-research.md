@@ -1,10 +1,10 @@
 ---
 id: TALK-1
 title: 'Scaffold the pnpm monorepo for talks, shared packages and research'
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-11 14:45'
-updated_date: '2026-12-11 14:50'
+updated_date: '2026-12-11 14:51'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -110,11 +110,11 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 The root pnpm-workspace.yaml lists packages/* and talks/* as workspace globs
-- [ ] #2 The root package.json is private, pins pnpm through its packageManager field and sets engines.node to the Node LTS line written in .nvmrc
-- [ ] #3 packages/README.md, talks/README.md and knowledge/README.md each state what belongs in that folder and its naming rule (talks/<kebab-slug>/, knowledge/<topic>.md)
-- [ ] #4 talks/README.md describes the folder of one talk: research/, planning.md, the slides source and assets/
-- [ ] #5 docs/decisions/0001-repository-layout.md records the monorepo layout and the research placement with status Accepted
-- [ ] #6 The root README.md explains the layout and the talk lifecycle from interview to research, planning, slides and optional PDF export
-- [ ] #7 Running pnpm install at the root of a clean clone completes without error and writes pnpm-lock.yaml
+- [x] #1 The root pnpm-workspace.yaml lists packages/* and talks/* as workspace globs
+- [x] #2 The root package.json is private, pins pnpm through its packageManager field and sets engines.node to the Node LTS line written in .nvmrc
+- [x] #3 packages/README.md, talks/README.md and knowledge/README.md each state what belongs in that folder and its naming rule (talks/<kebab-slug>/, knowledge/<topic>.md)
+- [x] #4 talks/README.md describes the folder of one talk: research/, planning.md, the slides source and assets/
+- [x] #5 docs/decisions/0001-repository-layout.md records the monorepo layout and the research placement with status Accepted
+- [x] #6 The root README.md explains the layout and the talk lifecycle from interview to research, planning, slides and optional PDF export
+- [x] #7 Running pnpm install at the root of a clean clone completes without error and writes pnpm-lock.yaml
 <!-- AC:END -->
