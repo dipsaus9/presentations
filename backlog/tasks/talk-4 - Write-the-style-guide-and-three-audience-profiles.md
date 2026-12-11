@@ -1,10 +1,10 @@
 ---
 id: TALK-4
 title: Write the style guide and three audience profiles
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-11 14:55'
-updated_date: '2026-12-11 15:10'
+updated_date: '2026-12-11 15:28'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -18,6 +18,13 @@ references:
   - docs/style/profiles/manager-nl.md
   - docs/decisions/0003-style-guide-and-profiles.md
   - README.md
+modified_files:
+  - README.md
+  - docs/decisions/0003-style-guide-and-profiles.md
+  - docs/style/guide.md
+  - docs/style/profiles/manager-en.md
+  - docs/style/profiles/manager-nl.md
+  - docs/style/profiles/technical-en.md
 type: docs
 ordinal: 4000
 ---
@@ -121,3 +128,18 @@ test_plan:
 - [x] #8 Each profile body describes its tone and vocabulary and gives one do and one don't example slide
 - [x] #9 docs/decisions/0003-style-guide-and-profiles.md records the two modes, the readability floor and per-profile limits, with status Accepted
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-11 15:28 UTC
+- Criteria met: 9 of 9 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 23,678 of 800,000 tokens
+- Runs: 1; resumes: 0
+- Parks: none
+- Grants: none
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
