@@ -1,10 +1,10 @@
 ---
 id: TALK-3
 title: 'Write the talk lifecycle and the interview, research and planning templates'
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-11 14:54'
-updated_date: '2026-12-11 15:09'
+updated_date: '2026-12-11 15:10'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -123,11 +123,11 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 docs/process.md describes the steps interview, research, planning, slides and optional PDF export, each with who runs it, its input, the file it writes and when it is done
-- [ ] #2 docs/templates/interview.md lists the interview rounds named in the context, each with its questions and the answer fields it fills
-- [ ] #3 docs/templates/research-note.md has sections for summary, body, open questions for planning and sources, each source with link, title and day read
-- [ ] #4 docs/templates/knowledge-topic.md has the research-note shape plus a list of the talks that link to the topic
-- [ ] #5 docs/templates/planning.md has a metadata block for audience profile, language, mode and duration, and a per-slide block with title, key message, layout, content, code or media, click steps and speaker notes
-- [ ] #6 talks/README.md and knowledge/README.md link to docs/process.md and to the template each folder uses
-- [ ] #7 No template contains syntax of a specific slide framework
+- [x] #1 docs/process.md describes the steps interview, research, planning, slides and optional PDF export, each with who runs it, its input, the file it writes and when it is done
+- [x] #2 docs/templates/interview.md lists the interview rounds named in the context, each with its questions and the answer fields it fills
+- [x] #3 docs/templates/research-note.md has sections for summary, body, open questions for planning and sources, each source with link, title and day read
+- [x] #4 docs/templates/knowledge-topic.md has the research-note shape plus a list of the talks that link to the topic
+- [x] #5 docs/templates/planning.md has a metadata block for audience profile, language, mode and duration, and a per-slide block with title, key message, layout, content, code or media, click steps and speaker notes
+- [x] #6 talks/README.md and knowledge/README.md link to docs/process.md and to the template each folder uses
+- [x] #7 No template contains syntax of a specific slide framework
 <!-- AC:END -->
