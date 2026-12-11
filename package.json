@@ -4,5 +4,11 @@
   "packageManager": "pnpm@12.28.0",
   "engines": {
     "node": "24.x"
+  },
+  "scripts": {
+    "spike:slidev": "pnpm --filter @spikes/slidev dev",
+    "spike:revealjs": "pnpm --filter @spikes/revealjs dev",
+    "spike:slidev:pdf": "pnpm --filter @spikes/slidev export",
+    "spike:revealjs:pdf": "pnpm --filter @spikes/revealjs export"
   }
 }

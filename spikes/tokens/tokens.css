@@ -1,0 +1,9 @@
+/* Shared design tokens: colors and fonts. Decks override single tokens in their own folder. */
+:root {
+  --color-bg: #0f172a;
+  --color-fg: #f1f5f9;
+  --color-accent: #38bdf8;
+  --color-muted: #94a3b8;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}

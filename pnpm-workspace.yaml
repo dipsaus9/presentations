@@ -1,3 +1,7 @@
 packages:
   - "packages/*"
   - "talks/*"
+  - "spikes/*"
+allowBuilds:
+  "@slidev/cli": false
+  playwright-chromium: true
