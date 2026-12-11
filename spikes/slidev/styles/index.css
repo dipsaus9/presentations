@@ -5,6 +5,6 @@
 .slidev-layout { background: var(--color-bg); color: var(--color-fg); font-family: var(--font-sans); }
 h1, h2 { color: var(--color-accent) !important; }
 code, pre { font-family: var(--font-mono) !important; }
-.zoom { transition: transform .6s ease; transform-origin: 0 40%; }
+.zoom { transition: transform .6s ease; transform-origin: 0 100%; }
 .zoom.on { transform: scale(1.6); }
 .caption { position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 2rem; background: #000a; color: var(--color-fg); }
