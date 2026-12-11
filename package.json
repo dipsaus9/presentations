@@ -5,6 +5,7 @@
   "engines": {
     "node": "24.x"
   },
+<<<<<<< 87533c4823879df98571193aedce1050d1c12429
   "devDependencies": {
     "markdownlint-cli2": "^0.24.2",
     "prettier": "^3.10.2"
@@ -12,5 +13,12 @@
   "scripts": {
     "format": "prettier --write .",
     "verify": "prettier --check . && markdownlint-cli2 \"**/*.md\""
+=======
+  "scripts": {
+    "spike:slidev": "pnpm --filter @spikes/slidev dev",
+    "spike:revealjs": "pnpm --filter @spikes/revealjs dev",
+    "spike:slidev:pdf": "pnpm --filter @spikes/slidev export",
+    "spike:revealjs:pdf": "pnpm --filter @spikes/revealjs export"
+>>>>>>> 6e78b39062fba9232555a01c37757b8978e46cbd
   }
 }
