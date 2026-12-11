@@ -1,10 +1,10 @@
 ---
 id: TALK-4
 title: Write the style guide and three audience profiles
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-11 14:55'
-updated_date: '2026-12-11 15:09'
+updated_date: '2026-12-11 15:10'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -111,13 +111,13 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 docs/style/guide.md states the base content rules: one idea per slide, at most 30 words of body text, at most 6 bullets and at most 15 visible code lines, with highlight steps or zoom for longer code and the rest in speaker notes
-- [ ] #2 docs/style/guide.md states WCAG AA contrast (4.5:1 normal, 3:1 large text) in both dark and light mode and no text under 24px at 1920x1080
-- [ ] #3 docs/style/guide.md has the sections content, layout, typography, color, code, media, motion and speaker notes, with motion naming the allowed transitions and a maximum duration
-- [ ] #4 docs/style/guide.md states that a profile may only tighten the base limits, never loosen them
-- [ ] #5 docs/style/profiles/technical-en.md, manager-en.md and manager-nl.md each start with YAML frontmatter holding id, language, maxWords, maxBullets, maxCodeLines, liveCoding and codeCaption
-- [ ] #6 manager-en and manager-nl set maxCodeLines to at most 8, liveCoding to false and codeCaption to true; technical-en sets liveCoding to true
-- [ ] #7 manager-nl lists the English technical terms that stay English and states that all other slide text is Dutch
-- [ ] #8 Each profile body describes its tone and vocabulary and gives one do and one don't example slide
-- [ ] #9 docs/decisions/0003-style-guide-and-profiles.md records the two modes, the readability floor and per-profile limits, with status Accepted
+- [x] #1 docs/style/guide.md states the base content rules: one idea per slide, at most 30 words of body text, at most 6 bullets and at most 15 visible code lines, with highlight steps or zoom for longer code and the rest in speaker notes
+- [x] #2 docs/style/guide.md states WCAG AA contrast (4.5:1 normal, 3:1 large text) in both dark and light mode and no text under 24px at 1920x1080
+- [x] #3 docs/style/guide.md has the sections content, layout, typography, color, code, media, motion and speaker notes, with motion naming the allowed transitions and a maximum duration
+- [x] #4 docs/style/guide.md states that a profile may only tighten the base limits, never loosen them
+- [x] #5 docs/style/profiles/technical-en.md, manager-en.md and manager-nl.md each start with YAML frontmatter holding id, language, maxWords, maxBullets, maxCodeLines, liveCoding and codeCaption
+- [x] #6 manager-en and manager-nl set maxCodeLines to at most 8, liveCoding to false and codeCaption to true; technical-en sets liveCoding to true
+- [x] #7 manager-nl lists the English technical terms that stay English and states that all other slide text is Dutch
+- [x] #8 Each profile body describes its tone and vocabulary and gives one do and one don't example slide
+- [x] #9 docs/decisions/0003-style-guide-and-profiles.md records the two modes, the readability floor and per-profile limits, with status Accepted
 <!-- AC:END -->
