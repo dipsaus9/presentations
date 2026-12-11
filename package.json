@@ -4,5 +4,13 @@
   "packageManager": "pnpm@12.28.0",
   "engines": {
     "node": "24.x"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.24.2",
+    "prettier": "^3.10.2"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "verify": "prettier --check . && markdownlint-cli2 \"**/*.md\""
   }
 }
