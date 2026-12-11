@@ -1,10 +1,10 @@
 ---
 id: TALK-2
 title: 'Spike: compare Slidev and reveal.js on one demo deck'
-status: Ready
+status: In Progress
 assignee: []
 created_date: '2026-12-11 14:50'
-updated_date: '2026-12-11 14:50'
+updated_date: '2026-12-11 15:09'
 labels:
   - 'tier:M'
   - 'role:developer'
