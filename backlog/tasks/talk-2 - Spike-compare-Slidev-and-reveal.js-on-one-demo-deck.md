@@ -1,10 +1,10 @@
 ---
 id: TALK-2
 title: 'Spike: compare Slidev and reveal.js on one demo deck'
-status: Ready
+status: Done
 assignee: []
 created_date: '2026-12-11 14:50'
-updated_date: '2026-12-11 14:50'
+updated_date: '2026-12-11 15:42'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -20,6 +20,29 @@ references:
   - spikes/revealjs/package.json
   - spikes/revealjs/index.html
   - docs/decisions/0002-slide-framework.md
+modified_files:
+  - .gitignore
+  - docs/decisions/0002-slide-framework.md
+  - package.json
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
+  - spikes/MEDIA.md
+  - spikes/revealjs/export-pdf.mjs
+  - spikes/revealjs/index.html
+  - spikes/revealjs/main.js
+  - spikes/revealjs/package.json
+  - spikes/revealjs/public/clip.mp3
+  - spikes/revealjs/public/clip.webm
+  - spikes/revealjs/public/photo.svg
+  - spikes/revealjs/styles.css
+  - spikes/slidev/package.json
+  - spikes/slidev/public/clip.mp3
+  - spikes/slidev/public/clip.webm
+  - spikes/slidev/public/photo.svg
+  - spikes/slidev/slides.md
+  - spikes/slidev/styles/index.css
+  - spikes/tokens/package.json
+  - spikes/tokens/tokens.css
 type: spike
 ordinal: 2000
 ---
@@ -108,13 +131,28 @@ unknowns: []
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 spikes/slidev and spikes/revealjs each hold the seven-slide demo deck described in the context, and each starts with one pnpm script run from the repository root
-- [ ] #2 In each deck, the code slide steps through three highlighted line ranges on click and then zooms into one region of the code
-- [ ] #3 In each deck, the code transition slide animates between two versions of the same function with unchanged lines staying in place, or the ADR states it could not be done
-- [ ] #4 In each deck, the live-coding slide runs code edited during the talk and shows its output on the slide, or the ADR states it could not be done and the workaround it would need
-- [ ] #5 In each deck, an audio clip and a video each play on click and a full-bleed image shows with its caption
-- [ ] #6 Both decks take colors and fonts from the shared spikes/tokens package, and each deck overrides one token in its own folder
-- [ ] #7 Each deck exports to a PDF with one pnpm command, and the PDF holds every slide with its code readable
-- [ ] #8 docs/decisions/0002-slide-framework.md, with status Proposed, scores both frameworks on code highlight and zoom, code transitions, live coding, audio and video, transition smoothness, theming across the monorepo, PDF export, authoring effort and project health
-- [ ] #9 The ADR lists each gap and workaround found per framework and ends with one recommended framework and its reasons
+- [x] #1 spikes/slidev and spikes/revealjs each hold the seven-slide demo deck described in the context, and each starts with one pnpm script run from the repository root
+- [x] #2 In each deck, the code slide steps through three highlighted line ranges on click and then zooms into one region of the code
+- [x] #3 In each deck, the code transition slide animates between two versions of the same function with unchanged lines staying in place, or the ADR states it could not be done
+- [x] #4 In each deck, the live-coding slide runs code edited during the talk and shows its output on the slide, or the ADR states it could not be done and the workaround it would need
+- [x] #5 In each deck, an audio clip and a video each play on click and a full-bleed image shows with its caption
+- [x] #6 Both decks take colors and fonts from the shared spikes/tokens package, and each deck overrides one token in its own folder
+- [x] #7 Each deck exports to a PDF with one pnpm command, and the PDF holds every slide with its code readable
+- [x] #8 docs/decisions/0002-slide-framework.md, with status Proposed, scores both frameworks on code highlight and zoom, code transitions, live coding, audio and video, transition smoothness, theming across the monorepo, PDF export, authoring effort and project health
+- [x] #9 The ADR lists each gap and workaround found per framework and ends with one recommended framework and its reasons
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-11 15:42 UTC
+- Criteria met: 9 of 9 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 94,770 of 800,000 tokens
+- Runs: 1; resumes: 0
+- Parks: none
+- Grants: none
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->

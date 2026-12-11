@@ -1,0 +1,16 @@
+{
+  "name": "@spikes/slidev",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "slidev slides.md --open false",
+    "export": "slidev export slides.md --output dist/slidev-demo.pdf --with-clicks"
+  },
+  "dependencies": {
+    "@slidev/cli": "53.2.1",
+    "@slidev/theme-default": "latest",
+    "@spikes/tokens": "workspace:*",
+    "playwright-chromium": "^1.65.2",
+    "vue": "^3.5.46"
+  }
+}
