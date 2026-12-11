@@ -1,0 +1,1 @@
+- Testing is secondary here: the maintainer tests every slide by hand. Test plans lead with manual steps; add automated tests only where they are cheap and guard shared code, never as a goal of their own. (2026-12-11)
