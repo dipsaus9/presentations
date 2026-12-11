@@ -1,10 +1,10 @@
 ---
 id: TALK-1
 title: 'Scaffold the pnpm monorepo for talks, shared packages and research'
-status: Ready
+status: In Progress
 assignee: []
 created_date: '2026-12-11 14:45'
-updated_date: '2026-12-11 14:45'
+updated_date: '2026-12-11 14:50'
 labels:
   - 'tier:M'
   - 'role:developer'
