@@ -1,1 +1,2 @@
 - Testing is secondary here: the maintainer tests every slide by hand. Test plans lead with manual steps; add automated tests only where they are cheap and guard shared code, never as a goal of their own. (2026-12-11)
+- Write every proposal in three short sections, Problem (what is wrong or missing), Why this (why this is the solution) and How (what we build, in steps), with the criteria after them, in the chat and in the story's context. (2026-12-11)
