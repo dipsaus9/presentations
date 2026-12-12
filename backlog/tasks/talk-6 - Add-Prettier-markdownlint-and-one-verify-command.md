@@ -1,10 +1,10 @@
 ---
 id: TALK-6
 title: 'Add Prettier, markdownlint and one verify command'
-status: Parked
+status: In Progress
 assignee: []
 created_date: '2026-12-11 14:59'
-updated_date: '2026-12-11 16:27'
+updated_date: '2026-12-12 11:28'
 labels:
   - 'tier:S'
   - 'role:developer'
@@ -113,10 +113,6 @@ test_plan:
     - kind: "manual"
       check: "Read the root README.md"
       expect: "It documents pnpm format and pnpm verify and what each checks or changes"
-park:
-  reason: "budget-exceeded"
-  from: "In Progress"
-  note: "time cap reached: 45 of 45 minutes since the worker started"
 ```
 <!-- SECTION:DESCRIPTION:END -->
 
@@ -141,4 +137,6 @@ Parked 2026-12-11 16:27 UTC: budget-exceeded
 - Review rounds: 0, failed 0 of 3
 - Budget used: 19,997 of 500,000 tokens; 7 of 90 turns; 45 of 45 minutes
 - Last good commit: 34c75ad11392b1add38d8a9e3cd941b7cbdecae3
+
+Resumed 2026-12-12 11:28 UTC; grants: budget +250,000 tokens, +45 turns, +23 minutes; note: Continue
 <!-- SECTION:NOTES:END -->
