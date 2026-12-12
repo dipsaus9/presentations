@@ -1,10 +1,10 @@
 ---
 id: TALK-6
 title: 'Add Prettier, markdownlint and one verify command'
-status: In Review
+status: In Progress
 assignee: []
 created_date: '2026-12-11 14:59'
-updated_date: '2026-12-12 11:36'
+updated_date: '2026-12-12 11:47'
 labels:
   - 'tier:S'
   - 'role:developer'
