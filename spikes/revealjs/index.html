@@ -1,21 +1,21 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <title>Framework spike</title>
-</head>
-<body>
-<div class="reveal"><div class="slides">
+  <head>
+    <meta charset="utf-8" />
+    <title>Framework spike</title>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-background-color="#0f172a">
+          <h1>Framework spike</h1>
+          <p>reveal.js demo deck, styled from shared tokens</p>
+        </section>
 
-<section data-background-color="#0f172a">
-  <h1>Framework spike</h1>
-  <p>reveal.js demo deck, styled from shared tokens</p>
-</section>
-
-<section>
-  <h2>Code: three ranges, then zoom</h2>
-  <div class="zoom">
-<pre><code class="language-ts" data-trim data-line-numbers="1-7|9-14|16-21">
+        <section>
+          <h2>Code: three ranges, then zoom</h2>
+          <div class="zoom">
+            <pre><code class="language-ts" data-trim data-line-numbers="1-7|9-14|16-21">
 type Item = { name: string; price: number; qty: number }
 
 function total(items: Item[]): number {
@@ -37,57 +37,66 @@ const cart: Item[] = [
 ]
 console.log(format(total(cart)))
 </code></pre>
-  </div>
-  <span class="fragment" id="zoom-trigger"></span>
-</section>
+          </div>
+          <span class="fragment" id="zoom-trigger"></span>
+        </section>
 
-<section data-auto-animate>
-  <h2>Code transition</h2>
-<pre data-id="code"><code class="language-ts" data-trim data-line-numbers>
+        <section data-auto-animate>
+          <h2>Code transition</h2>
+          <pre
+            data-id="code"
+          ><code class="language-ts" data-trim data-line-numbers>
 function total(items: Item[]): number {
   let sum = 0
   for (const i of items) sum += i.price * i.qty
   return sum
 }
 </code></pre>
-</section>
-<section data-auto-animate>
-  <h2>Code transition</h2>
-<pre data-id="code"><code class="language-ts" data-trim data-line-numbers>
+        </section>
+        <section data-auto-animate>
+          <h2>Code transition</h2>
+          <pre
+            data-id="code"
+          ><code class="language-ts" data-trim data-line-numbers>
 function total(items: Item[], tax = 0): number {
   let sum = 0
   for (const i of items) sum += i.price * i.qty
   return sum * (1 + tax)
 }
 </code></pre>
-</section>
+        </section>
 
-<section>
-  <h2>Live coding</h2>
-  <textarea id="live">const items = [1, 2, 3]
+        <section>
+          <h2>Live coding</h2>
+          <textarea id="live">
+const items = [1, 2, 3]
 console.log(items.map((x) => x * 2))</textarea>
-  <button id="run">Run</button>
-  <pre><code id="live-out"></code></pre>
-</section>
+          <button id="run">Run</button>
+          <pre><code id="live-out"></code></pre>
+        </section>
 
-<section>
-  <h2>Media</h2>
-  <audio id="aud" src="/clip.mp3" controls></audio>
-  <button id="play-audio">▶ play audio</button>
-  <video id="vid" src="/clip.webm" width="400"></video>
-  <button id="play-video">▶ play video</button>
-</section>
+        <section>
+          <h2>Media</h2>
+          <audio id="aud" src="/clip.mp3" controls></audio>
+          <button id="play-audio">▶ play audio</button>
+          <video id="vid" src="/clip.webm" width="400"></video>
+          <button id="play-video">▶ play video</button>
+        </section>
 
-<section class="full" data-background-image="/photo.svg" data-background-size="cover">
-  <div class="caption">A full-bleed image with its caption</div>
-</section>
+        <section
+          class="full"
+          data-background-image="/photo.svg"
+          data-background-size="cover"
+        >
+          <div class="caption">A full-bleed image with its caption</div>
+        </section>
 
-<section data-transition="fade">
-  <h1>Thank you</h1>
-  <p>Closing slide with a different transition</p>
-</section>
-
-</div></div>
-<script type="module" src="/main.js"></script>
-</body>
+        <section data-transition="fade">
+          <h1>Thank you</h1>
+          <p>Closing slide with a different transition</p>
+        </section>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
 </html>

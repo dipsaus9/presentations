@@ -1,10 +1,10 @@
 ---
 id: TALK-6
 title: 'Add Prettier, markdownlint and one verify command'
-status: Ready
+status: In Review
 assignee: []
 created_date: '2026-12-11 14:59'
-updated_date: '2026-12-11 14:59'
+updated_date: '2026-12-12 11:47'
 labels:
   - 'tier:S'
   - 'role:developer'
@@ -118,10 +118,25 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 The root package.json has prettier and markdownlint-cli2 as dev dependencies, pinned in pnpm-lock.yaml
-- [ ] #2 pnpm format at the root rewrites the files it covers to Prettier formatting
-- [ ] #3 pnpm verify at the root runs the Prettier check and then markdownlint, and exits non-zero on the first failure
-- [ ] #4 Both .prettierignore and the ignores of .markdownlint-cli2.jsonc exclude backlog/, .dipo/, node_modules/ and pnpm-lock.yaml
-- [ ] #5 pnpm verify passes on every file it covers after this story, profiles with frontmatter and templates with placeholders included
-- [ ] #6 The root README.md documents pnpm format and pnpm verify and what each does
+- [x] #1 The root package.json has prettier and markdownlint-cli2 as dev dependencies, pinned in pnpm-lock.yaml
+- [x] #2 pnpm format at the root rewrites the files it covers to Prettier formatting
+- [x] #3 pnpm verify at the root runs the Prettier check and then markdownlint, and exits non-zero on the first failure
+- [x] #4 Both .prettierignore and the ignores of .markdownlint-cli2.jsonc exclude backlog/, .dipo/, node_modules/ and pnpm-lock.yaml
+- [x] #5 pnpm verify passes on every file it covers after this story, profiles with frontmatter and templates with placeholders included
+- [x] #6 The root README.md documents pnpm format and pnpm verify and what each does
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Parked 2026-12-11 16:27 UTC: budget-exceeded
+- Detail: time cap reached: 45 of 45 minutes since the worker started
+- Run: run_01M9JWACWW5NGM2E395XCNX525
+- Criteria met: 6 of 6 (as the worker reported them)
+- Loops: 0 of 3; CI attempts: 0 of 2
+- Review rounds: 0, failed 0 of 3
+- Budget used: 19,997 of 500,000 tokens; 7 of 90 turns; 45 of 45 minutes
+- Last good commit: 34c75ad11392b1add38d8a9e3cd941b7cbdecae3
+
+Resumed 2026-12-12 11:28 UTC; grants: budget +250,000 tokens, +45 turns, +23 minutes; note: Continue
+<!-- SECTION:NOTES:END -->

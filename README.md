@@ -19,3 +19,8 @@ Each step is described in [docs/process.md](docs/process.md), with templates in 
 3. Planning session, written to `planning.md`.
 4. Slides.
 5. Run locally, with an optional PDF export. Talks are never hosted.
+
+## Formatting and checks
+
+- `pnpm format`: rewrites the Markdown and config files to Prettier formatting.
+- `pnpm verify`: runs the Prettier check, then markdownlint, and exits non-zero at the first failure. `backlog/` and `.dipo/` are not covered.
