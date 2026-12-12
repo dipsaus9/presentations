@@ -1,10 +1,10 @@
 ---
 id: TALK-6
 title: 'Add Prettier, markdownlint and one verify command'
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-11 14:59'
-updated_date: '2026-12-12 11:28'
+updated_date: '2026-12-12 11:36'
 labels:
   - 'tier:S'
   - 'role:developer'
@@ -118,12 +118,12 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 The root package.json has prettier and markdownlint-cli2 as dev dependencies, pinned in pnpm-lock.yaml
-- [ ] #2 pnpm format at the root rewrites the files it covers to Prettier formatting
-- [ ] #3 pnpm verify at the root runs the Prettier check and then markdownlint, and exits non-zero on the first failure
-- [ ] #4 Both .prettierignore and the ignores of .markdownlint-cli2.jsonc exclude backlog/, .dipo/, node_modules/ and pnpm-lock.yaml
-- [ ] #5 pnpm verify passes on every file it covers after this story, profiles with frontmatter and templates with placeholders included
-- [ ] #6 The root README.md documents pnpm format and pnpm verify and what each does
+- [x] #1 The root package.json has prettier and markdownlint-cli2 as dev dependencies, pinned in pnpm-lock.yaml
+- [x] #2 pnpm format at the root rewrites the files it covers to Prettier formatting
+- [x] #3 pnpm verify at the root runs the Prettier check and then markdownlint, and exits non-zero on the first failure
+- [x] #4 Both .prettierignore and the ignores of .markdownlint-cli2.jsonc exclude backlog/, .dipo/, node_modules/ and pnpm-lock.yaml
+- [x] #5 pnpm verify passes on every file it covers after this story, profiles with frontmatter and templates with placeholders included
+- [x] #6 The root README.md documents pnpm format and pnpm verify and what each does
 <!-- AC:END -->
 
 ## Implementation Notes
