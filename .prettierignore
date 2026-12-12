@@ -2,3 +2,5 @@ backlog/
 .dipo/
 node_modules/
 pnpm-lock.yaml
+spikes/slidev/slides.md
+talks/**/slides.md

@@ -17,26 +17,26 @@ Slidev demo deck, styled from shared tokens
 <div class="zoom" :class="{ on: $clicks >= 4 }">
 
 ```ts {1-7|9-14|16-21}
-type Item = { name: string; price: number; qty: number };
+type Item = { name: string; price: number; qty: number }
 
 function total(items: Item[]): number {
-  let sum = 0;
-  for (const i of items) sum += i.price * i.qty;
-  return sum;
+  let sum = 0
+  for (const i of items) sum += i.price * i.qty
+  return sum
 }
 
 function format(n: number): string {
   return new Intl.NumberFormat("en", {
     style: "currency",
     currency: "EUR",
-  }).format(n);
+  }).format(n)
 }
 
 const cart: Item[] = [
   { name: "pen", price: 1.5, qty: 4 },
   { name: "book", price: 12, qty: 1 },
-];
-console.log(format(total(cart)));
+]
+console.log(format(total(cart)))
 ```
 
 </div>
@@ -50,17 +50,17 @@ console.log(format(total(cart)));
 ````md magic-move {lines:true}
 ```ts
 function total(items: Item[]): number {
-  let sum = 0;
-  for (const i of items) sum += i.price * i.qty;
-  return sum;
+  let sum = 0
+  for (const i of items) sum += i.price * i.qty
+  return sum
 }
 ```
 
 ```ts
 function total(items: Item[], tax = 0): number {
-  let sum = 0;
-  for (const i of items) sum += i.price * i.qty;
-  return sum * (1 + tax);
+  let sum = 0
+  for (const i of items) sum += i.price * i.qty
+  return sum * (1 + tax)
 }
 ```
 ````
@@ -70,8 +70,8 @@ function total(items: Item[], tax = 0): number {
 # Live coding
 
 ```ts {monaco-run} {autorun:false, height:'200px'}
-const items = [1, 2, 3];
-console.log(items.map((x) => x * 2));
+const items = [1, 2, 3]
+console.log(items.map((x) => x * 2))
 ```
 
 ---
@@ -98,7 +98,6 @@ Video
 </div>
 
 ---
-
 layout: image
 image: /photo.svg
 ---
@@ -106,7 +105,6 @@ image: /photo.svg
 <div class="caption">A full-bleed image with its caption</div>
 
 ---
-
 transition: fade
 ---
 
