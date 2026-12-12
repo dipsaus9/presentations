@@ -1,5 +1,11 @@
 {
-  "ignores": ["backlog/**", ".dipo/**", "node_modules/**", "pnpm-lock.yaml"],
+  "ignores": [
+    "backlog/**",
+    ".dipo/**",
+    "**/node_modules/**",
+    "spikes/slidev/slides.md",
+    "pnpm-lock.yaml",
+  ],
   "config": {
     "default": true,
     "MD013": false,

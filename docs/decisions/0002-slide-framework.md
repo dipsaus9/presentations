@@ -14,18 +14,18 @@ What was checked, in a headless Chromium: every slide rendered and screenshotted
 
 Scores are 1 (poor) to 5 (very good).
 
-| Criterion | Slidev | reveal.js |
-| --- | --- | --- |
-| Code highlight and zoom | 5: `{1-7\|9-14\|16-21}` steps on click; zoom is CSS driven by `$clicks` | 4: `data-line-numbers="1-7\|9-14\|16-21"` steps on click; zoom is a CSS class set by a fragment listener |
-| Code transitions | 5: `magic-move` animates changed tokens, unchanged lines stay | 4: `data-auto-animate` with `data-id` on the `pre`; unchanged lines stay, changed lines fade. Needs two sections |
-| Live coding | 4: `{monaco-run}` gives a Monaco editor that runs the code and shows the output on the slide | 1: nothing maintained; a textarea plus `new Function` works but has no highlighting, no TypeScript and no error display |
-| Audio and video | 3: plain `<audio>` and `<video>` with a button; no built-in play-on-click | 3: the same; `data-autoplay` exists only for background media |
-| Transition smoothness | 4: slide transitions per slide (`transition:`); Vue transitions between clicks | 4: per-slide `data-transition`, auto-animate; very mature |
-| Theming across the monorepo | 4: `styles/index.css` imports the shared tokens; themes and Vue components are npm packages | 3: CSS variables work; shared components mean hand-written JS or web components |
-| PDF export | 4: `slidev export --with-clicks`, one page per click state (12 pages) | 3: own Playwright script around `?print-pdf` (11 pages; code steps as separate pages) |
-| Authoring effort | 5: one markdown file, no glue | 3: HTML plus `main.js`, `vite`, export script written by hand |
-| Project health | 4: 49.8k stars, release 2026-11-29, 224 open issues | 5: 72.7k stars, mature; last push 2026-09-30, 945 open issues |
-| Total | 38 | 30 |
+| Criterion                   | Slidev                                                                                       | reveal.js                                                                                                               |
+| --------------------------- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Code highlight and zoom     | 5: `{1-7\|9-14\|16-21}` steps on click; zoom is CSS driven by `$clicks`                      | 4: `data-line-numbers="1-7\|9-14\|16-21"` steps on click; zoom is a CSS class set by a fragment listener                |
+| Code transitions            | 5: `magic-move` animates changed tokens, unchanged lines stay                                | 4: `data-auto-animate` with `data-id` on the `pre`; unchanged lines stay, changed lines fade. Needs two sections        |
+| Live coding                 | 4: `{monaco-run}` gives a Monaco editor that runs the code and shows the output on the slide | 1: nothing maintained; a textarea plus `new Function` works but has no highlighting, no TypeScript and no error display |
+| Audio and video             | 3: plain `<audio>` and `<video>` with a button; no built-in play-on-click                    | 3: the same; `data-autoplay` exists only for background media                                                           |
+| Transition smoothness       | 4: slide transitions per slide (`transition:`); Vue transitions between clicks               | 4: per-slide `data-transition`, auto-animate; very mature                                                               |
+| Theming across the monorepo | 4: `styles/index.css` imports the shared tokens; themes and Vue components are npm packages  | 3: CSS variables work; shared components mean hand-written JS or web components                                         |
+| PDF export                  | 4: `slidev export --with-clicks`, one page per click state (12 pages)                        | 3: own Playwright script around `?print-pdf` (11 pages; code steps as separate pages)                                   |
+| Authoring effort            | 5: one markdown file, no glue                                                                | 3: HTML plus `main.js`, `vite`, export script written by hand                                                           |
+| Project health              | 4: 49.8k stars, release 2026-11-29, 224 open issues                                          | 5: 72.7k stars, mature; last push 2026-09-30, 945 open issues                                                           |
+| Total                       | 38                                                                                           | 30                                                                                                                      |
 
 ## Gaps and workarounds
 

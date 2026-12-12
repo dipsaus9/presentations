@@ -16,10 +16,12 @@ const deck = new Reveal({
 
 // Zoom on the last fragment of the code slide.
 deck.on("fragmentshown", (e) => {
-  if (e.fragment.id === "zoom-trigger") document.querySelector(".zoom").classList.add("on");
+  if (e.fragment.id === "zoom-trigger")
+    document.querySelector(".zoom").classList.add("on");
 });
 deck.on("fragmenthidden", (e) => {
-  if (e.fragment.id === "zoom-trigger") document.querySelector(".zoom").classList.remove("on");
+  if (e.fragment.id === "zoom-trigger")
+    document.querySelector(".zoom").classList.remove("on");
 });
 
 // Live coding: no plugin exists, so a textarea is evaluated by hand (workaround).
@@ -37,8 +39,13 @@ document.getElementById("run").addEventListener("click", () => {
 });
 
 // Media on click.
-for (const [btn, el] of [["play-audio", "aud"], ["play-video", "vid"]]) {
-  document.getElementById(btn).addEventListener("click", () => document.getElementById(el).play());
+for (const [btn, el] of [
+  ["play-audio", "aud"],
+  ["play-video", "vid"],
+]) {
+  document
+    .getElementById(btn)
+    .addEventListener("click", () => document.getElementById(el).play());
 }
 
 deck.initialize();
