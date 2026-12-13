@@ -1,20 +1,27 @@
 {
   "name": "presentations",
   "private": true,
+  "type": "module",
   "packageManager": "pnpm@12.28.0",
   "engines": {
     "node": "24.x"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "markdownlint-cli2": "^0.24.2",
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1"
   },
   "scripts": {
     "format": "prettier --write .",
-    "verify": "prettier --check . && markdownlint-cli2 \"**/*.md\"",
+    "verify": "prettier --check . && markdownlint-cli2 \"**/*.md\" && pnpm typecheck && pnpm test",
     "spike:slidev": "pnpm --filter @spikes/slidev dev",
     "spike:revealjs": "pnpm --filter @spikes/revealjs dev",
     "spike:slidev:pdf": "pnpm --filter @spikes/slidev export",
-    "spike:revealjs:pdf": "pnpm --filter @spikes/revealjs export"
+    "spike:revealjs:pdf": "pnpm --filter @spikes/revealjs export",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
   }
 }
