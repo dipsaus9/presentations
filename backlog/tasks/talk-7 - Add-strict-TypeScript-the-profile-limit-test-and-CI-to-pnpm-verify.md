@@ -1,10 +1,10 @@
 ---
 id: TALK-7
 title: Add strict TypeScript and the profile-limit test to pnpm verify
-status: Ready
+status: In Progress
 assignee: []
 created_date: '2026-12-11 15:06'
-updated_date: '2026-12-13 09:30'
+updated_date: '2026-12-13 13:20'
 labels:
   - 'tier:M'
   - 'role:developer'
