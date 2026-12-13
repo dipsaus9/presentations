@@ -1,10 +1,10 @@
 ---
 id: TALK-8
 title: Replace the spikes with the shared Slidev theme package
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-12 11:34'
-updated_date: '2026-12-13 18:53'
+updated_date: '2026-12-13 18:54'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -134,17 +134,17 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 spikes/ no longer exists, pnpm-workspace.yaml lists no spikes/* glob and the root package.json has no spike:* script
-- [ ] #2 packages/slidev-theme is a workspace package named @presentations/slidev-theme-base whose package.json sets slidev.colorSchema to both and slidev.defaults.transition to fade
-- [ ] #3 The preview deck headmatter sets canvasWidth 1920 and fonts with provider none, sans Inter and mono JetBrains Mono, and the theme README lists this headmatter as required for every talk
-- [ ] #4 The theme loads Inter and JetBrains Mono from installed @fontsource packages, and the preview deck shows both fonts with the network off
-- [ ] #5 The theme defines dark and light colors as CSS custom properties, and a talk changes the accent by overriding --color-accent alone
-- [ ] #6 The theme README lists every text and background pair, syntax colors included, with its contrast ratio in both modes, each at least 4.5:1, or 3:1 for large text
-- [ ] #7 No text style of the theme, code, captions and labels included, renders below 24px on the 1920 wide canvas
-- [ ] #8 The theme offers the layouts title, statement, bullets, code and media
-- [ ] #9 The theme documents only the transitions none, fade and slide, and each lasts at most 400 ms
-- [ ] #10 pnpm theme:preview at the root starts the preview deck, which shows every layout in both dark and light mode
-- [ ] #11 docs/decisions/0004-slidev-theme.md, with status Accepted, records the fonts, the palette rule, the canvas width and the transitions, and ADR 0002's status reads Accepted
+- [x] #1 spikes/ no longer exists, pnpm-workspace.yaml lists no spikes/* glob and the root package.json has no spike:* script
+- [x] #2 packages/slidev-theme is a workspace package named @presentations/slidev-theme-base whose package.json sets slidev.colorSchema to both and slidev.defaults.transition to fade
+- [x] #3 The preview deck headmatter sets canvasWidth 1920 and fonts with provider none, sans Inter and mono JetBrains Mono, and the theme README lists this headmatter as required for every talk
+- [x] #4 The theme loads Inter and JetBrains Mono from installed @fontsource packages, and the preview deck shows both fonts with the network off
+- [x] #5 The theme defines dark and light colors as CSS custom properties, and a talk changes the accent by overriding --color-accent alone
+- [x] #6 The theme README lists every text and background pair, syntax colors included, with its contrast ratio in both modes, each at least 4.5:1, or 3:1 for large text
+- [x] #7 No text style of the theme, code, captions and labels included, renders below 24px on the 1920 wide canvas
+- [x] #8 The theme offers the layouts title, statement, bullets, code and media
+- [x] #9 The theme documents only the transitions none, fade and slide, and each lasts at most 400 ms
+- [x] #10 pnpm theme:preview at the root starts the preview deck, which shows every layout in both dark and light mode
+- [x] #11 docs/decisions/0004-slidev-theme.md, with status Accepted, records the fonts, the palette rule, the canvas width and the transitions, and ADR 0002's status reads Accepted
 <!-- AC:END -->
 
 ## Implementation Notes
