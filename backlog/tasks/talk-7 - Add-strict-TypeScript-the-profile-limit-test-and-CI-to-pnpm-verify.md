@@ -1,10 +1,10 @@
 ---
 id: TALK-7
 title: Add strict TypeScript and the profile-limit test to pnpm verify
-status: Ready
+status: Done
 assignee: []
 created_date: '2026-12-11 15:06'
-updated_date: '2026-12-13 12:49'
+updated_date: '2026-12-13 17:53'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -20,6 +20,14 @@ references:
   - vitest.config.ts
   - tests/style-profiles.test.ts
   - README.md
+modified_files:
+  - README.md
+  - package.json
+  - pnpm-lock.yaml
+  - tests/style-profiles.test.ts
+  - tsconfig.base.json
+  - tsconfig.json
+  - vitest.config.ts
 type: task
 ordinal: 7000
 ---
@@ -77,10 +85,43 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 The root package.json has typescript, vitest and a YAML parser as dev dependencies, pinned in pnpm-lock.yaml
-- [ ] #2 A strict tsconfig.base.json exists at the root, and a root tsconfig.json extends it and covers tests/
-- [ ] #3 pnpm verify at the root runs the Prettier check, markdownlint, typecheck and tests in that order and exits non-zero at the first failure
-- [ ] #4 tests/style-profiles.test.ts fails, naming the file and the field, when a profile in docs/style/profiles lacks one of id, language, maxWords, maxBullets, maxCodeLines, liveCoding or codeCaption
-- [ ] #5 tests/style-profiles.test.ts fails when a profile sets maxWords above 30, maxBullets above 6 or maxCodeLines above 15, and holds these base values as named constants with a comment pointing to docs/style/guide.md
-- [ ] #6 pnpm verify passes on the repository after this story, and the root README.md documents the typecheck and test steps
+- [x] #1 The root package.json has typescript, vitest and a YAML parser as dev dependencies, pinned in pnpm-lock.yaml
+- [x] #2 A strict tsconfig.base.json exists at the root, and a root tsconfig.json extends it and covers tests/
+- [x] #3 pnpm verify at the root runs the Prettier check, markdownlint, typecheck and tests in that order and exits non-zero at the first failure
+- [x] #4 tests/style-profiles.test.ts fails, naming the file and the field, when a profile in docs/style/profiles lacks one of id, language, maxWords, maxBullets, maxCodeLines, liveCoding or codeCaption
+- [x] #5 tests/style-profiles.test.ts fails when a profile sets maxWords above 30, maxBullets above 6 or maxCodeLines above 15, and holds these base values as named constants with a comment pointing to docs/style/guide.md
+- [x] #6 pnpm verify passes on the repository after this story, and the root README.md documents the typecheck and test steps
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Parked 2026-12-13 14:54 UTC: budget-exceeded
+- Detail: no part handed; time cap reached: 94 of 90 minutes since the worker started
+- Run: run_01M9QQ8BDKR4KZK9EQZRDD3KNF
+- Criteria met: 0 of 6 (as the worker reported them)
+- Loops: 0 of 5; CI attempts: 0 of 2
+- Review rounds: 0, failed 0 of 3
+- Budget used: 91,009 of 800,000 tokens; 4 of 200 turns; 94 of 90 minutes
+- Last good commit: 12741f9a6a3a463a6532e3a96c2561197223fbb4
+
+Resumed 2026-12-13 14:55 UTC; grants: budget +800,000 tokens, +200 turns, +90 minutes; note: Your time cap ran out mostly outside your work: the box install took 30 minutes (no package cache yet) and dipo's daemon was restarted at 14:24, which started you a new session at 14:26. Go on with t…
+<!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-13 17:53 UTC
+- Criteria met: 6 of 6 (as the worker reported them)
+- Loops: 1; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 121,800 of 1,600,000 tokens
+- Runs: 1; resumes: 2
+- Parks: 2
+  - 2026-12-13 10:58 UTC by-maintainer: Broken install scripts
+  - 2026-12-13 14:54 UTC budget-exceeded: no part handed; time cap reached: 94 of 90 minutes since the worker started
+- Grants: 1
+  - 2026-12-13 14:55 UTC budget +800,000 tokens, +200 turns, +90 minutes
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
