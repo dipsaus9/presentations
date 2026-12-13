@@ -1,10 +1,10 @@
 ---
 id: TALK-7
 title: Add strict TypeScript and the profile-limit test to pnpm verify
-status: Parked
+status: Ready
 assignee: []
 created_date: '2026-12-11 15:06'
-updated_date: '2026-12-13 10:58'
+updated_date: '2026-12-13 12:49'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -72,10 +72,6 @@ test_plan:
       expect: "The verify workflow runs pnpm verify on the pull request and passes"
     - kind: "automated"
       check: "tests/style-profiles.test.ts passes on the three profiles technical-en, manager-en and manager-nl"
-park:
-  reason: "by-maintainer"
-  from: "Ready"
-  note: "Broken install scripts"
 ```
 <!-- SECTION:DESCRIPTION:END -->
 
