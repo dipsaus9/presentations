@@ -1,10 +1,10 @@
 ---
 id: TALK-8
 title: Replace the spikes with the shared Slidev theme package
-status: In Progress
+status: Parked
 assignee: []
 created_date: '2026-12-12 11:34'
-updated_date: '2026-12-13 17:50'
+updated_date: '2026-12-13 18:53'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -129,6 +129,10 @@ test_plan:
     - kind: "manual"
       check: "Read pnpm-workspace.yaml, the root package.json and ADR 0002 and 0004"
       expect: "No spikes glob or spike scripts remain; ADR 0002 and 0004 both read Accepted"
+park:
+  reason: "worker-failed"
+  from: "In Progress"
+  note: "no valid report: no structured_output"
 ```
 <!-- SECTION:DESCRIPTION:END -->
 
@@ -146,3 +150,16 @@ test_plan:
 - [ ] #10 pnpm theme:preview at the root starts the preview deck, which shows every layout in both dark and light mode
 - [ ] #11 docs/decisions/0004-slidev-theme.md, with status Accepted, records the fonts, the palette rule, the canvas width and the transitions, and ADR 0002's status reads Accepted
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Parked 2026-12-13 18:53 UTC: worker-failed
+- Detail: no valid report: no structured_output
+- Run: run_01M9R88JYCENKZ3ZJE1CSV29R4
+- Criteria met: 11 of 11 (as the worker reported them)
+- Loops: 0 of 5; CI attempts: 0 of 2
+- Review rounds: 0, failed 0 of 3
+- Budget used: 58,252 of 800,000 tokens; 25 of 200 turns; 63 of 90 minutes
+- Last good commit: 4bf7c22a0876f12ad83982fa5c01bdae9d32bb57
+<!-- SECTION:NOTES:END -->
