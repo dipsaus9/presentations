@@ -50,6 +50,24 @@ html.dark {
   color: var(--color-fg);
 }
 
+.slidev-layout h4,
+.slidev-layout h5,
+.slidev-layout h6 {
+  font-size: var(--size-body);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-fg);
+}
+
+.slidev-layout p {
+  line-height: 1.4;
+}
+
+.slidev-layout blockquote,
+.slidev-layout kbd {
+  font-size: var(--size-small);
+}
+
 .slidev-layout a {
   color: var(--color-accent);
 }

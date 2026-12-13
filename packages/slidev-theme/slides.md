@@ -6,6 +6,7 @@ fonts:
   provider: none
   sans: Inter
   mono: JetBrains Mono
+layout: title
 ---
 
 # Theme preview
