@@ -1,10 +1,10 @@
 ---
 id: TALK-7
 title: Add strict TypeScript and the profile-limit test to pnpm verify
-status: Parked
+status: In Progress
 assignee: []
 created_date: '2026-12-11 15:06'
-updated_date: '2026-12-13 14:54'
+updated_date: '2026-12-13 14:55'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -72,10 +72,6 @@ test_plan:
       expect: "The verify workflow runs pnpm verify on the pull request and passes"
     - kind: "automated"
       check: "tests/style-profiles.test.ts passes on the three profiles technical-en, manager-en and manager-nl"
-park:
-  reason: "budget-exceeded"
-  from: "In Progress"
-  note: "no part handed; time cap reached: 94 of 90 minutes since the worker started"
 ```
 <!-- SECTION:DESCRIPTION:END -->
 
@@ -100,4 +96,6 @@ Parked 2026-12-13 14:54 UTC: budget-exceeded
 - Review rounds: 0, failed 0 of 3
 - Budget used: 91,009 of 800,000 tokens; 4 of 200 turns; 94 of 90 minutes
 - Last good commit: 12741f9a6a3a463a6532e3a96c2561197223fbb4
+
+Resumed 2026-12-13 14:55 UTC; grants: budget +800,000 tokens, +200 turns, +90 minutes; note: Your time cap ran out mostly outside your work: the box install took 30 minutes (no package cache yet) and dipo's daemon was restarted at 14:24, which started you a new session at 14:26. Go on with t…
 <!-- SECTION:NOTES:END -->
