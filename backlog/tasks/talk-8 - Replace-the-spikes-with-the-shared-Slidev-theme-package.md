@@ -1,7 +1,7 @@
 ---
 id: TALK-8
 title: Replace the spikes with the shared Slidev theme package
-status: Parked
+status: In Progress
 assignee: []
 created_date: '2026-12-12 11:34'
 updated_date: '2026-12-13 18:53'
@@ -129,10 +129,6 @@ test_plan:
     - kind: "manual"
       check: "Read pnpm-workspace.yaml, the root package.json and ADR 0002 and 0004"
       expect: "No spikes glob or spike scripts remain; ADR 0002 and 0004 both read Accepted"
-park:
-  reason: "worker-failed"
-  from: "In Progress"
-  note: "no valid report: no structured_output"
 ```
 <!-- SECTION:DESCRIPTION:END -->
 
@@ -162,4 +158,6 @@ Parked 2026-12-13 18:53 UTC: worker-failed
 - Review rounds: 0, failed 0 of 3
 - Budget used: 58,252 of 800,000 tokens; 25 of 200 turns; 63 of 90 minutes
 - Last good commit: 4bf7c22a0876f12ad83982fa5c01bdae9d32bb57
+
+Resumed 2026-12-13 18:53 UTC; grants: none; note: Your session ended on two 'Request timed out' errors from the model (18:25 and 18:53 UTC), not on your work. Your parts are committed (836ffe1, c8c29e3, merged with main). Check pnpm verify once, fin…
 <!-- SECTION:NOTES:END -->
