@@ -4,4 +4,4 @@ packages:
   - "spikes/*"
 allowBuilds:
   "@slidev/cli": false
-  playwright-chromium: true
+  playwright-chromium: false
