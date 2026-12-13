@@ -1,10 +1,10 @@
 ---
 id: TALK-9
 title: Pin Node 26 LTS instead of Node 24
-status: Ready
+status: In Progress
 assignee: []
 created_date: '2026-12-13 09:27'
-updated_date: '2026-12-13 09:27'
+updated_date: '2026-12-13 17:47'
 labels:
   - 'tier:S'
   - 'role:developer'
