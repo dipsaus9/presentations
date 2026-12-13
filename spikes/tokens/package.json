@@ -2,5 +2,7 @@
   "name": "@spikes/tokens",
   "private": true,
   "version": "0.0.0",
-  "files": ["tokens.css"]
+  "files": [
+    "tokens.css"
+  ]
 }

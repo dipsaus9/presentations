@@ -1,14 +1,55 @@
 @import "@spikes/tokens/tokens.css";
 /* Per-talk override of one token. */
-:root { --color-accent: #a3e635; }
+:root {
+  --color-accent: #a3e635;
+}
 
-.reveal { font-family: var(--font-sans); color: var(--color-fg); }
-.reveal h1, .reveal h2 { color: var(--color-accent); text-transform: none; }
-.reveal pre, .reveal code { font-family: var(--font-mono); }
-.reveal pre { width: 100%; box-shadow: none; font-size: 0.5em; }
-.reveal pre code { max-height: none; overflow: visible; }
-.zoom { transition: transform .6s ease; transform-origin: 0 100%; }
-.zoom.on { transform: scale(1.5); }
-.reveal .slides > section.full { top: 0 !important; height: 720px; }
-.caption { position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 2rem; background: #000a; font-size: 0.8em; }
-#live { width: 100%; height: 6em; font: 0.6em var(--font-mono); background: #1e293b; color: var(--color-fg); }
+.reveal {
+  font-family: var(--font-sans);
+  color: var(--color-fg);
+}
+.reveal h1,
+.reveal h2 {
+  color: var(--color-accent);
+  text-transform: none;
+}
+.reveal pre,
+.reveal code {
+  font-family: var(--font-mono);
+}
+.reveal pre {
+  width: 100%;
+  box-shadow: none;
+  font-size: 0.5em;
+}
+.reveal pre code {
+  max-height: none;
+  overflow: visible;
+}
+.zoom {
+  transition: transform 0.6s ease;
+  transform-origin: 0 100%;
+}
+.zoom.on {
+  transform: scale(1.5);
+}
+.reveal .slides > section.full {
+  top: 0 !important;
+  height: 720px;
+}
+.caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem 2rem;
+  background: #000a;
+  font-size: 0.8em;
+}
+#live {
+  width: 100%;
+  height: 6em;
+  font: 0.6em var(--font-mono);
+  background: #1e293b;
+  color: var(--color-fg);
+}

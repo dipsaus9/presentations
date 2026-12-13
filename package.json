@@ -5,7 +5,13 @@
   "engines": {
     "node": "24.x"
   },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.24.2",
+    "prettier": "^3.10.2"
+  },
   "scripts": {
+    "format": "prettier --write .",
+    "verify": "prettier --check . && markdownlint-cli2 \"**/*.md\"",
     "spike:slidev": "pnpm --filter @spikes/slidev dev",
     "spike:revealjs": "pnpm --filter @spikes/revealjs dev",
     "spike:slidev:pdf": "pnpm --filter @spikes/slidev export",

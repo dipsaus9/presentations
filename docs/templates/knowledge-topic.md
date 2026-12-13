@@ -16,9 +16,9 @@ Facts, each with the source it came from, for example "(source 1)".
 
 ## Sources
 
-| # | Link | Title | Day read |
-|---|------|-------|----------|
-| 1 | <url> | <title> | <YYYY-MM-DD> |
+| #   | Link  | Title   | Day read     |
+| --- | ----- | ------- | ------------ |
+| 1   | <url> | <title> | <YYYY-MM-DD> |
 
 ## Talks that link here
 
