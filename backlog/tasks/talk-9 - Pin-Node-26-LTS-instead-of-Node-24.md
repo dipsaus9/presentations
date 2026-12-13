@@ -1,10 +1,10 @@
 ---
 id: TALK-9
 title: Pin Node 26 LTS instead of Node 24
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-13 09:27'
-updated_date: '2026-12-13 17:47'
+updated_date: '2026-12-13 17:59'
 labels:
   - 'tier:S'
   - 'role:developer'
@@ -15,6 +15,9 @@ references:
   - .nvmrc
   - package.json
   - pnpm-lock.yaml
+modified_files:
+  - .nvmrc
+  - package.json
 type: chore
 ordinal: 9000
 ---
@@ -104,3 +107,18 @@ test_plan:
 - [ ] #4 pnpm verify at the root passes on Node 26
 - [x] #5 No file outside backlog/, .dipo/ and node_modules/ still pins Node 24
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-13 17:59 UTC
+- Criteria met: 3 of 5 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 1, failed 0
+- Budget used: 20,195 of 500,000 tokens
+- Runs: 1; resumes: 0
+- Parks: none
+- Grants: none
+- Web calls: 0 searches, 0 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
