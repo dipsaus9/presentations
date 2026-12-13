@@ -12,9 +12,6 @@
   "scripts": {
     "format": "prettier --write .",
     "verify": "prettier --check . && markdownlint-cli2 \"**/*.md\"",
-    "spike:slidev": "pnpm --filter @spikes/slidev dev",
-    "spike:revealjs": "pnpm --filter @spikes/revealjs dev",
-    "spike:slidev:pdf": "pnpm --filter @spikes/slidev export",
-    "spike:revealjs:pdf": "pnpm --filter @spikes/revealjs export"
+    "theme:preview": "pnpm --filter @presentations/slidev-theme-base dev"
   }
 }
