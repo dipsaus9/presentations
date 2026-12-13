@@ -1,10 +1,10 @@
 ---
 id: TALK-8
 title: Replace the spikes with the shared Slidev theme package
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-12 11:34'
-updated_date: '2026-12-13 19:11'
+updated_date: '2026-12-13 19:12'
 labels:
   - 'tier:M'
   - 'role:developer'
