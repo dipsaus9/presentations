@@ -1,7 +1,7 @@
 ---
 id: TALK-9
 title: Pin Node 26 LTS instead of Node 24
-status: In Progress
+status: In Review
 assignee: []
 created_date: '2026-12-13 09:27'
 updated_date: '2026-12-13 17:47'
@@ -98,9 +98,9 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 The file .nvmrc at the repository root holds 26
-- [ ] #2 The root package.json sets engines.node to 26.x
+- [x] #1 The file .nvmrc at the repository root holds 26
+- [x] #2 The root package.json sets engines.node to 26.x
 - [ ] #3 On Node 26 with the pnpm version from the packageManager field, pnpm install --frozen-lockfile at the root of a clean clone completes without error
 - [ ] #4 pnpm verify at the root passes on Node 26
-- [ ] #5 No file outside backlog/, .dipo/ and node_modules/ still pins Node 24
+- [x] #5 No file outside backlog/, .dipo/ and node_modules/ still pins Node 24
 <!-- AC:END -->
