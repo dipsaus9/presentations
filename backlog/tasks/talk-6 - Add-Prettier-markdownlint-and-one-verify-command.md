@@ -1,10 +1,10 @@
 ---
 id: TALK-6
 title: 'Add Prettier, markdownlint and one verify command'
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-11 14:59'
-updated_date: '2026-12-12 11:47'
+updated_date: '2026-12-13 09:19'
 labels:
   - 'tier:S'
   - 'role:developer'
@@ -20,6 +20,23 @@ references:
   - .prettierignore
   - .markdownlint-cli2.jsonc
   - README.md
+modified_files:
+  - .markdownlint-cli2.jsonc
+  - .prettierignore
+  - .prettierrc
+  - README.md
+  - docs/decisions/0002-slide-framework.md
+  - docs/templates/interview.md
+  - docs/templates/knowledge-topic.md
+  - docs/templates/research-note.md
+  - package.json
+  - pnpm-lock.yaml
+  - spikes/revealjs/export-pdf.mjs
+  - spikes/revealjs/index.html
+  - spikes/revealjs/main.js
+  - spikes/revealjs/styles.css
+  - spikes/slidev/styles/index.css
+  - spikes/tokens/package.json
 type: chore
 ordinal: 6000
 ---
@@ -140,3 +157,20 @@ Parked 2026-12-11 16:27 UTC: budget-exceeded
 
 Resumed 2026-12-12 11:28 UTC; grants: budget +250,000 tokens, +45 turns, +23 minutes; note: Continue
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-13 09:19 UTC
+- Criteria met: 6 of 6 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 2, failed 1
+- Budget used: 74,618 of 750,000 tokens
+- Runs: 1; resumes: 1
+- Parks: 1
+  - 2026-12-11 16:27 UTC budget-exceeded: time cap reached: 45 of 45 minutes since the worker started
+- Grants: 1
+  - 2026-12-12 11:28 UTC budget +250,000 tokens, +45 turns, +23 minutes
+- Web calls: 0 searches, 1 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
