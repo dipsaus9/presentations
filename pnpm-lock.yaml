@@ -204,27 +204,7 @@ importers:
         specifier: ^2.9.1
         version: 2.9.1
 
-<<<<<<< c8c29e3544eb322968f3896342e30acd7870b308
   packages/slidev-theme:
-=======
-  spikes/revealjs:
-    dependencies:
-      '@spikes/tokens':
-        specifier: workspace:*
-        version: link:../tokens
-      reveal.js:
-        specifier: ^6.0.2
-        version: 6.0.2
-    devDependencies:
-      playwright-chromium:
-        specifier: ^1.65.2
-        version: 1.65.2
-      vite:
-        specifier: ^8.4.0
-        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
-
-  spikes/slidev:
->>>>>>> cba9c1a49071a307b597eccc1ad7e53900c235f3
     dependencies:
       '@fontsource/inter':
         specifier: ^5.2.8
@@ -234,20 +214,7 @@ importers:
         version: 5.3.1
       '@slidev/cli':
         specifier: 53.2.1
-<<<<<<< c8c29e3544eb322968f3896342e30acd7870b308
-        version: 53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@types/markdown-it@14.2.0)(@types/node@22.20.7)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(srvx@1.0.9)(vite@8.4.2(@types/node@22.20.7)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(postcss@8.5.34)(rolldown@1.4.0)(srvx@1.0.9)
-=======
-        version: 53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@types/markdown-it@14.2.0)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(srvx@1.0.9)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.2)(postcss@8.5.34)(rolldown@1.4.0)(srvx@1.0.9)
-      '@slidev/theme-default':
-        specifier: latest
-        version: 0.25.0
-      '@spikes/tokens':
-        specifier: workspace:*
-        version: link:../tokens
-      playwright-chromium:
-        specifier: ^1.65.2
-        version: 1.65.2
->>>>>>> cba9c1a49071a307b597eccc1ad7e53900c235f3
+        version: 53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@types/markdown-it@14.2.0)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(srvx@1.0.9)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(postcss@8.5.34)(rolldown@1.4.0)(srvx@1.0.9)
       vue:
         specifier: ^3.5.46
         version: 3.5.47(typescript@6.0.3)
@@ -4101,11 +4068,7 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-<<<<<<< c8c29e3544eb322968f3896342e30acd7870b308
-  '@slidev/cli@53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@types/markdown-it@14.2.0)(@types/node@22.20.7)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(srvx@1.0.9)(vite@8.4.2(@types/node@22.20.7)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(postcss@8.5.34)(rolldown@1.4.0)(srvx@1.0.9)':
-=======
-  '@slidev/cli@53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@types/markdown-it@14.2.0)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(srvx@1.0.9)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(playwright-chromium@1.65.2)(postcss@8.5.34)(rolldown@1.4.0)(srvx@1.0.9)':
->>>>>>> cba9c1a49071a307b597eccc1ad7e53900c235f3
+  '@slidev/cli@53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@types/markdown-it@14.2.0)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(srvx@1.0.9)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(lightningcss@1.33.0)(markdown-it@14.3.3)(oxc-parser@0.153.0)(postcss@8.5.34)(rolldown@1.4.0)(srvx@1.0.9)':
     dependencies:
       '@antfu/ni': 30.6.0
       '@antfu/utils': 9.3.0
@@ -4351,19 +4314,7 @@ snapshots:
     dependencies:
       roughjs: 4.6.6
 
-<<<<<<< c8c29e3544eb322968f3896342e30acd7870b308
-  '@slidev/types@53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@22.20.7)(jiti@2.7.0)(yaml@2.9.1))':
-=======
-  '@slidev/theme-default@0.25.0':
-    dependencies:
-      '@slidev/types': 0.47.5
-      codemirror-theme-vars: 0.1.2
-      prism-theme-vars: 0.2.5
-
-  '@slidev/types@0.47.5': {}
-
   '@slidev/types@53.2.1(@nuxt/kit@3.21.11)(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.47)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.9))(rolldown@1.4.0)(srvx@1.0.9)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
->>>>>>> cba9c1a49071a307b597eccc1ad7e53900c235f3
     dependencies:
       '@antfu/utils': 9.3.0
       '@shikijs/markdown-it': 4.6.1
