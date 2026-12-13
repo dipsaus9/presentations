@@ -23,4 +23,6 @@ Each step is described in [docs/process.md](docs/process.md), with templates in 
 ## Formatting and checks
 
 - `pnpm format`: rewrites the Markdown and config files to Prettier formatting.
-- `pnpm verify`: runs the Prettier check, then markdownlint, and exits non-zero at the first failure. `backlog/` and `.dipo/` are not covered.
+- `pnpm typecheck`: runs strict TypeScript (`tsconfig.json`, extending `tsconfig.base.json`) over `tests/`.
+- `pnpm test`: runs Vitest, including `tests/style-profiles.test.ts`, which checks that every audience profile holds its required fields and never loosens the base limits of the style guide.
+- `pnpm verify`: runs the Prettier check, markdownlint, typecheck and tests in that order, and exits non-zero at the first failure. `backlog/` and `.dipo/` are not covered.
