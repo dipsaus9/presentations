@@ -3,7 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "description": "The shared Slidev theme for every talk",
-  "keywords": ["slidev-theme", "slidev"],
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
   "engines": {
     "slidev": ">=53.0.0"
   },

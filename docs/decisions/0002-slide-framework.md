@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed
+Accepted
 
 ## Context
 
@@ -49,7 +49,7 @@ reveal.js:
 
 ## Decision
 
-Proposed: build every presentation on Slidev, for the reasons and scores in this record.
+Build every presentation on Slidev, for the reasons and scores in this record.
 
 Reasons:
 
@@ -61,7 +61,7 @@ Reasons:
 
 ## Consequences
 
-- If accepted, the shared theme, components and talk template are built on Slidev; ADR 0001's note that the framework is open is closed.
+- The shared theme, components and talk template are built on Slidev; ADR 0001's note that the framework is open is closed.
 - A follow-up removes `spikes/`, then builds the real theme from the tokens idea.
 - Zoom and media-on-click become shared components.
 - Talks stay local; PDF export needs Playwright's Chromium on the machine.

@@ -1,0 +1,26 @@
+# 0004 Slidev theme
+
+## Status
+
+Accepted
+
+## Context
+
+[0002](0002-slide-framework.md) chose Slidev, where a theme is a package. The style guide sets rules (two modes, WCAG AA, a 24px floor, five layouts, three transitions up to 400 ms) but no colors or fonts. The spike tokens named Inter and JetBrains Mono, yet no deck loaded font files. On 2026-12-11 the maintainer chose Inter for text, JetBrains Mono for code, and a neutral palette with one accent per mode that a talk may override. Talks run locally, so nothing may load from the web.
+
+## Decision
+
+One Slidev theme package for every talk: local Inter and JetBrains Mono, a neutral dark and light palette with one overridable accent, a 1920 wide canvas, transitions none, fade and slide up to 400 ms.
+
+- Package: `packages/slidev-theme`, named `@presentations/slidev-theme-base` (Slidev requires the `slidev-theme-` prefix). Its `package.json` sets `slidev.colorSchema` to `both` and `slidev.defaults.transition` to `fade`.
+- Fonts: Inter (text) and JetBrains Mono (code) from the `@fontsource` packages, imported in the theme styles. Each deck sets `fonts` with provider `none`, sans `Inter` and mono `JetBrains Mono`.
+- Palette rule: colors are CSS custom properties for dark and light. A talk overrides `--color-accent` alone. Every text and background pair, syntax colors included, is at least 4.5:1 (3:1 for large text) in both modes, and the theme README lists each measured ratio.
+- Canvas: each deck sets `canvasWidth: 1920`, so theme sizes are real pixels at 1920x1080. No text style is below 24px.
+- Layouts: title, statement, bullets, code and media.
+- Transitions: only none, fade and slide, each at most 400 ms. Slidev's others cannot be removed, only left undocumented.
+
+## Consequences
+
+- `canvasWidth` and `fonts` live in each deck's headmatter, not the theme, because Slidev's theme guide does not confirm they work from `slidev.defaults`. A talk that drops them loses the 24px scale and the local fonts. The theme README lists them as required; a later new-talk command writes them.
+- A talk that overrides `--color-accent` must keep the contrast ratios itself.
+- `spikes/` is removed. Code zoom and media components come in later stories.
