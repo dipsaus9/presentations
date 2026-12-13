@@ -1,10 +1,10 @@
 ---
 id: TALK-7
 title: Add strict TypeScript and the profile-limit test to pnpm verify
-status: In Progress
+status: Parked
 assignee: []
 created_date: '2026-12-11 15:06'
-updated_date: '2026-12-13 13:22'
+updated_date: '2026-12-13 14:54'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -72,6 +72,10 @@ test_plan:
       expect: "The verify workflow runs pnpm verify on the pull request and passes"
     - kind: "automated"
       check: "tests/style-profiles.test.ts passes on the three profiles technical-en, manager-en and manager-nl"
+park:
+  reason: "budget-exceeded"
+  from: "In Progress"
+  note: "no part handed; time cap reached: 94 of 90 minutes since the worker started"
 ```
 <!-- SECTION:DESCRIPTION:END -->
 
@@ -84,3 +88,16 @@ test_plan:
 - [ ] #5 tests/style-profiles.test.ts fails when a profile sets maxWords above 30, maxBullets above 6 or maxCodeLines above 15, and holds these base values as named constants with a comment pointing to docs/style/guide.md
 - [ ] #6 pnpm verify passes on the repository after this story, and the root README.md documents the typecheck and test steps
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Parked 2026-12-13 14:54 UTC: budget-exceeded
+- Detail: no part handed; time cap reached: 94 of 90 minutes since the worker started
+- Run: run_01M9QQ8BDKR4KZK9EQZRDD3KNF
+- Criteria met: 0 of 6 (as the worker reported them)
+- Loops: 0 of 5; CI attempts: 0 of 2
+- Review rounds: 0, failed 0 of 3
+- Budget used: 91,009 of 800,000 tokens; 4 of 200 turns; 94 of 90 minutes
+- Last good commit: 12741f9a6a3a463a6532e3a96c2561197223fbb4
+<!-- SECTION:NOTES:END -->
