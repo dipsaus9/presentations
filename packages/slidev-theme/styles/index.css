@@ -1,0 +1,103 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/700.css";
+@import "./tokens.css";
+
+:root {
+  --slidev-theme-primary: var(--color-accent);
+  --slidev-transition-duration: var(--transition-duration);
+  --slidev-code-background: var(--color-code-bg);
+  --slidev-code-foreground: var(--color-code-fg);
+  --slidev-code-font-family: var(--font-mono);
+  --slidev-code-font-size: var(--size-code);
+  --slidev-code-line-height: 1.5;
+  --slidev-code-padding: 24px;
+  --slidev-code-radius: 8px;
+  --slidev-code-tab-text-color: var(--color-muted);
+  --slidev-code-tab-active-text-color: var(--color-fg);
+  --slidev-code-tab-font-size: var(--size-small);
+}
+
+html.dark {
+  --slidev-code-background: var(--color-code-bg);
+  --slidev-code-foreground: var(--color-code-fg);
+  --slidev-code-tab-text-color: var(--color-muted);
+  --slidev-code-tab-active-text-color: var(--color-fg);
+}
+
+.slidev-layout {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-size: var(--size-body);
+  line-height: 1.4;
+  padding: var(--space-margin);
+}
+
+.slidev-layout h1 {
+  font-size: var(--size-title);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-accent);
+}
+
+.slidev-layout h2,
+.slidev-layout h3 {
+  font-size: var(--size-heading);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-fg);
+}
+
+.slidev-layout h4,
+.slidev-layout h5,
+.slidev-layout h6 {
+  font-size: var(--size-body);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-fg);
+}
+
+.slidev-layout p {
+  line-height: 1.4;
+}
+
+.slidev-layout blockquote,
+.slidev-layout kbd {
+  font-size: var(--size-small);
+}
+
+.slidev-layout a {
+  color: var(--color-accent);
+}
+
+.slidev-layout code,
+.slidev-layout pre {
+  font-family: var(--font-mono);
+}
+
+.slidev-layout :not(pre) > code {
+  font-size: var(--size-code);
+  color: var(--color-code-fg);
+  background: var(--color-code-bg);
+}
+
+/* Captions, labels and notes: the smallest text, never below 24px. */
+.slidev-layout small,
+.slidev-layout sub,
+.slidev-layout sup,
+.slidev-layout figcaption,
+.slidev-layout .caption,
+.slidev-layout .label {
+  font-size: var(--size-small);
+  color: var(--color-muted);
+}
+
+.slidev-code .line {
+  font-size: var(--size-code);
+}
+
+.slidev-code-line-numbers .slidev-code code .line::before {
+  color: var(--color-muted);
+}

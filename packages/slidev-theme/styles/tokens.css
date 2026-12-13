@@ -1,0 +1,43 @@
+/* Colors for both modes. A talk overrides --color-accent alone, in its own style.css. */
+:root {
+  --color-bg: #ffffff;
+  --color-fg: #0f172a;
+  --color-muted: #475569;
+  --color-accent: #0369a1;
+  --color-code-bg: #f1f5f9;
+  --color-code-fg: #0f172a;
+  --color-syntax-keyword: #6d28d9;
+  --color-syntax-string: #166534;
+  --color-syntax-number: #9a3412;
+  --color-syntax-function: #0369a1;
+  --color-syntax-type: #854d0e;
+  --color-syntax-comment: #475569;
+}
+
+html.dark {
+  --color-bg: #0f172a;
+  --color-fg: #f1f5f9;
+  --color-muted: #cbd5e1;
+  --color-accent: #38bdf8;
+  --color-code-bg: #1e293b;
+  --color-code-fg: #e2e8f0;
+  --color-syntax-keyword: #c4b5fd;
+  --color-syntax-string: #86efac;
+  --color-syntax-number: #fdba74;
+  --color-syntax-function: #7dd3fc;
+  --color-syntax-type: #fde68a;
+  --color-syntax-comment: #a5b4c8;
+}
+
+/* Type scale in px on the 1920 wide canvas; the smallest step is the 24px floor. */
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --size-title: 96px;
+  --size-heading: 72px;
+  --size-body: 40px;
+  --size-code: 28px;
+  --size-small: 24px;
+  --space-margin: 128px;
+  --transition-duration: 0.4s;
+}

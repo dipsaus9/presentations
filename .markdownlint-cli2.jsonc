@@ -3,8 +3,8 @@
     "backlog/**",
     ".dipo/**",
     "**/node_modules/**",
-    "spikes/slidev/slides.md",
     "talks/**/slides.md",
+    "packages/slidev-theme/slides.md",
     "pnpm-lock.yaml",
   ],
   "config": {

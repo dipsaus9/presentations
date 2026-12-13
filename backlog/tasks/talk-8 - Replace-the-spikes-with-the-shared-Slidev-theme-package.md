@@ -1,10 +1,10 @@
 ---
 id: TALK-8
 title: Replace the spikes with the shared Slidev theme package
-status: Ready
+status: Done
 assignee: []
 created_date: '2026-12-12 11:34'
-updated_date: '2026-12-12 11:34'
+updated_date: '2026-12-13 19:24'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -29,6 +29,45 @@ references:
   - docs/decisions/0002-slide-framework.md
   - docs/decisions/0004-slidev-theme.md
   - README.md
+modified_files:
+  - .markdownlint-cli2.jsonc
+  - .prettierignore
+  - README.md
+  - docs/decisions/0002-slide-framework.md
+  - docs/decisions/0004-slidev-theme.md
+  - package.json
+  - packages/README.md
+  - packages/slidev-theme/README.md
+  - packages/slidev-theme/layouts/bullets.vue
+  - packages/slidev-theme/layouts/code.vue
+  - packages/slidev-theme/layouts/media.vue
+  - packages/slidev-theme/layouts/statement.vue
+  - packages/slidev-theme/layouts/title.vue
+  - packages/slidev-theme/package.json
+  - packages/slidev-theme/public/photo.svg
+  - packages/slidev-theme/setup/shiki.ts
+  - packages/slidev-theme/slides.md
+  - packages/slidev-theme/styles/index.css
+  - packages/slidev-theme/styles/tokens.css
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
+  - spikes/MEDIA.md
+  - spikes/revealjs/export-pdf.mjs
+  - spikes/revealjs/index.html
+  - spikes/revealjs/main.js
+  - spikes/revealjs/package.json
+  - spikes/revealjs/public/clip.mp3
+  - spikes/revealjs/public/clip.webm
+  - spikes/revealjs/public/photo.svg
+  - spikes/revealjs/styles.css
+  - spikes/slidev/package.json
+  - spikes/slidev/public/clip.mp3
+  - spikes/slidev/public/clip.webm
+  - spikes/slidev/public/photo.svg
+  - spikes/slidev/slides.md
+  - spikes/slidev/styles/index.css
+  - spikes/tokens/package.json
+  - spikes/tokens/tokens.css
 type: feature
 ordinal: 8000
 ---
@@ -134,15 +173,46 @@ test_plan:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 spikes/ no longer exists, pnpm-workspace.yaml lists no spikes/* glob and the root package.json has no spike:* script
-- [ ] #2 packages/slidev-theme is a workspace package named @presentations/slidev-theme-base whose package.json sets slidev.colorSchema to both and slidev.defaults.transition to fade
-- [ ] #3 The preview deck headmatter sets canvasWidth 1920 and fonts with provider none, sans Inter and mono JetBrains Mono, and the theme README lists this headmatter as required for every talk
-- [ ] #4 The theme loads Inter and JetBrains Mono from installed @fontsource packages, and the preview deck shows both fonts with the network off
-- [ ] #5 The theme defines dark and light colors as CSS custom properties, and a talk changes the accent by overriding --color-accent alone
-- [ ] #6 The theme README lists every text and background pair, syntax colors included, with its contrast ratio in both modes, each at least 4.5:1, or 3:1 for large text
-- [ ] #7 No text style of the theme, code, captions and labels included, renders below 24px on the 1920 wide canvas
-- [ ] #8 The theme offers the layouts title, statement, bullets, code and media
-- [ ] #9 The theme documents only the transitions none, fade and slide, and each lasts at most 400 ms
-- [ ] #10 pnpm theme:preview at the root starts the preview deck, which shows every layout in both dark and light mode
-- [ ] #11 docs/decisions/0004-slidev-theme.md, with status Accepted, records the fonts, the palette rule, the canvas width and the transitions, and ADR 0002's status reads Accepted
+- [x] #1 spikes/ no longer exists, pnpm-workspace.yaml lists no spikes/* glob and the root package.json has no spike:* script
+- [x] #2 packages/slidev-theme is a workspace package named @presentations/slidev-theme-base whose package.json sets slidev.colorSchema to both and slidev.defaults.transition to fade
+- [x] #3 The preview deck headmatter sets canvasWidth 1920 and fonts with provider none, sans Inter and mono JetBrains Mono, and the theme README lists this headmatter as required for every talk
+- [x] #4 The theme loads Inter and JetBrains Mono from installed @fontsource packages, and the preview deck shows both fonts with the network off
+- [x] #5 The theme defines dark and light colors as CSS custom properties, and a talk changes the accent by overriding --color-accent alone
+- [x] #6 The theme README lists every text and background pair, syntax colors included, with its contrast ratio in both modes, each at least 4.5:1, or 3:1 for large text
+- [x] #7 No text style of the theme, code, captions and labels included, renders below 24px on the 1920 wide canvas
+- [x] #8 The theme offers the layouts title, statement, bullets, code and media
+- [x] #9 The theme documents only the transitions none, fade and slide, and each lasts at most 400 ms
+- [x] #10 pnpm theme:preview at the root starts the preview deck, which shows every layout in both dark and light mode
+- [x] #11 docs/decisions/0004-slidev-theme.md, with status Accepted, records the fonts, the palette rule, the canvas width and the transitions, and ADR 0002's status reads Accepted
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Parked 2026-12-13 18:53 UTC: worker-failed
+- Detail: no valid report: no structured_output
+- Run: run_01M9R88JYCENKZ3ZJE1CSV29R4
+- Criteria met: 11 of 11 (as the worker reported them)
+- Loops: 0 of 5; CI attempts: 0 of 2
+- Review rounds: 0, failed 0 of 3
+- Budget used: 58,252 of 800,000 tokens; 25 of 200 turns; 63 of 90 minutes
+- Last good commit: 4bf7c22a0876f12ad83982fa5c01bdae9d32bb57
+
+Resumed 2026-12-13 18:53 UTC; grants: none; note: Your session ended on two 'Request timed out' errors from the model (18:25 and 18:53 UTC), not on your work. Your parts are committed (836ffe1, c8c29e3, merged with main). Check pnpm verify once, fin…
+<!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-13 19:24 UTC
+- Criteria met: 11 of 11 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 2, failed 1
+- Budget used: 112,299 of 800,000 tokens
+- Runs: 1; resumes: 1
+- Parks: 1
+  - 2026-12-13 18:53 UTC worker-failed: no valid report: no structured_output
+- Grants: none
+- Web calls: 0 searches, 4 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
