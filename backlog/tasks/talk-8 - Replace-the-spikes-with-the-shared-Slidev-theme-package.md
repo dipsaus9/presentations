@@ -1,10 +1,10 @@
 ---
 id: TALK-8
 title: Replace the spikes with the shared Slidev theme package
-status: In Review
+status: Done
 assignee: []
 created_date: '2026-12-12 11:34'
-updated_date: '2026-12-13 19:12'
+updated_date: '2026-12-13 19:24'
 labels:
   - 'tier:M'
   - 'role:developer'
@@ -29,6 +29,45 @@ references:
   - docs/decisions/0002-slide-framework.md
   - docs/decisions/0004-slidev-theme.md
   - README.md
+modified_files:
+  - .markdownlint-cli2.jsonc
+  - .prettierignore
+  - README.md
+  - docs/decisions/0002-slide-framework.md
+  - docs/decisions/0004-slidev-theme.md
+  - package.json
+  - packages/README.md
+  - packages/slidev-theme/README.md
+  - packages/slidev-theme/layouts/bullets.vue
+  - packages/slidev-theme/layouts/code.vue
+  - packages/slidev-theme/layouts/media.vue
+  - packages/slidev-theme/layouts/statement.vue
+  - packages/slidev-theme/layouts/title.vue
+  - packages/slidev-theme/package.json
+  - packages/slidev-theme/public/photo.svg
+  - packages/slidev-theme/setup/shiki.ts
+  - packages/slidev-theme/slides.md
+  - packages/slidev-theme/styles/index.css
+  - packages/slidev-theme/styles/tokens.css
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
+  - spikes/MEDIA.md
+  - spikes/revealjs/export-pdf.mjs
+  - spikes/revealjs/index.html
+  - spikes/revealjs/main.js
+  - spikes/revealjs/package.json
+  - spikes/revealjs/public/clip.mp3
+  - spikes/revealjs/public/clip.webm
+  - spikes/revealjs/public/photo.svg
+  - spikes/revealjs/styles.css
+  - spikes/slidev/package.json
+  - spikes/slidev/public/clip.mp3
+  - spikes/slidev/public/clip.webm
+  - spikes/slidev/public/photo.svg
+  - spikes/slidev/slides.md
+  - spikes/slidev/styles/index.css
+  - spikes/tokens/package.json
+  - spikes/tokens/tokens.css
 type: feature
 ordinal: 8000
 ---
@@ -161,3 +200,19 @@ Parked 2026-12-13 18:53 UTC: worker-failed
 
 Resumed 2026-12-13 18:53 UTC; grants: none; note: Your session ended on two 'Request timed out' errors from the model (18:25 and 18:53 UTC), not on your work. Your parts are committed (836ffe1, c8c29e3, merged with main). Check pnpm verify once, fin…
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 2026-12-13 19:24 UTC
+- Criteria met: 11 of 11 (as the worker reported them)
+- Loops: 0; CI attempts: 0 (red heads, reviewed or closed out, before this close-out)
+- Review rounds: 2, failed 1
+- Budget used: 112,299 of 800,000 tokens
+- Runs: 1; resumes: 1
+- Parks: 1
+  - 2026-12-13 18:53 UTC worker-failed: no valid report: no structured_output
+- Grants: none
+- Web calls: 0 searches, 4 fetches
+- Proposals filed: 0
+<!-- SECTION:FINAL_SUMMARY:END -->
