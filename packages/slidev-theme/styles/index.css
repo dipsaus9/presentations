@@ -26,7 +26,10 @@ html.dark {
   --slidev-code-tab-active-text-color: var(--color-fg);
 }
 
+/* Every layout fills the slide, so its background does too, however short the content. */
 .slidev-layout {
+  box-sizing: border-box;
+  height: 100%;
   background: var(--color-bg);
   color: var(--color-fg);
   font-family: var(--font-sans);
@@ -100,4 +103,12 @@ html.dark {
 
 .slidev-code-line-numbers .slidev-code code .line::before {
   color: var(--color-muted);
+}
+
+/* The area around the slide (a window that is not 16:9, a transition) shows the slide's own
+   background, never the browser's white or black. */
+html,
+body,
+#app {
+  background: var(--color-bg);
 }
