@@ -3,4 +3,5 @@ backlog/
 node_modules/
 pnpm-lock.yaml
 talks/**/slides.md
+talks/*/research/private/
 packages/slidev-theme/slides.md
