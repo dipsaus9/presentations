@@ -2,3 +2,7 @@ node_modules/
 *.log
 .DS_Store
 dist/
+
+# Private research per talk: raw source material (chat history, drafts, run
+# data) that stays on the maintainer's machine. See talks/README.md.
+talks/*/research/private/

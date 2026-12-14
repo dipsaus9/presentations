@@ -1,9 +1,11 @@
 {
   "ignores": [
+    ".git/**",
     "backlog/**",
     ".dipo/**",
     "**/node_modules/**",
     "talks/**/slides.md",
+    "talks/*/research/private/**",
     "packages/slidev-theme/slides.md",
     "pnpm-lock.yaml",
   ],
