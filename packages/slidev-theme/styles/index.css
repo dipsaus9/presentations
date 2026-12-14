@@ -17,6 +17,8 @@
   --slidev-code-tab-text-color: var(--color-muted);
   --slidev-code-tab-active-text-color: var(--color-fg);
   --slidev-code-tab-font-size: var(--size-small);
+  /* The area around the slide in a window that is not 16:9 (Slidev paints it black). */
+  --slidev-slide-container-background: var(--color-bg);
 }
 
 html.dark {
@@ -26,7 +28,10 @@ html.dark {
   --slidev-code-tab-active-text-color: var(--color-fg);
 }
 
+/* Every layout fills the slide, so its background does too, however short the content. */
 .slidev-layout {
+  box-sizing: border-box;
+  height: 100%;
   background: var(--color-bg);
   color: var(--color-fg);
   font-family: var(--font-sans);
@@ -100,4 +105,10 @@ html.dark {
 
 .slidev-code-line-numbers .slidev-code code .line::before {
   color: var(--color-muted);
+}
+
+/* Slidev's own page behind the slides shows during a fade or slide transition; it is white or
+   #121212 unless the theme paints it. The id outranks Slidev's scoped dark rule. */
+#app .slidev-slide-content {
+  background: var(--color-bg);
 }
