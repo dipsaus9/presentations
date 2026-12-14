@@ -28,8 +28,14 @@ describe("the theme's background", () => {
     expect(rule).toMatch(/background:\s*var\(--color-bg\)/);
   });
 
-  it("also fills the area around the slide", () => {
-    expect(block(/html,\s*body,\s*#app/)).toMatch(
+  it("also fills the area around the slide, in every mode", () => {
+    expect(block(/:root/)).toMatch(
+      /--slidev-slide-container-background:\s*var\(--color-bg\)/,
+    );
+  });
+
+  it("shows behind a transition, not Slidev's white or #121212", () => {
+    expect(block(/#app \.slidev-slide-content/)).toMatch(
       /background:\s*var\(--color-bg\)/,
     );
   });

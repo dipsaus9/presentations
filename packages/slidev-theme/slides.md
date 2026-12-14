@@ -21,6 +21,14 @@ transition: slide-left
 # One idea per slide
 
 ---
+layout: default
+---
+
+# Slidev's default layout
+
+A short slide: the background still fills it
+
+---
 layout: bullets
 transition: none
 ---
