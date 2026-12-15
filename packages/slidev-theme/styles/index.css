@@ -44,7 +44,9 @@ html.dark {
   font-size: var(--size-title);
   font-weight: 700;
   line-height: 1.1;
-  color: var(--color-accent);
+  /* Titles use the text color; the accent marks only underlines, bullets and links,
+     so an accent title never sits on a background of the same hue. */
+  color: var(--color-fg);
 }
 
 .slidev-layout h2,
@@ -109,6 +111,15 @@ html.dark {
 
 .slidev-code .line {
   font-size: var(--size-code);
+}
+
+/* Lines outside the current highlight step. Slidev fades them to 30% opacity, which
+   drops below 4.5:1; a flat muted color keeps them readable in both modes instead. */
+.slidev-code .slidev-code-dishonored {
+  opacity: 1;
+}
+.slidev-code .slidev-code-dishonored span {
+  color: var(--color-muted) !important;
 }
 
 .slidev-code-line-numbers .slidev-code code .line::before {

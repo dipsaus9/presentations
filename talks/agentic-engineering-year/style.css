@@ -1,0 +1,9 @@
+/* Warm accent for the kitchen theme, complementary to the dark blue background.
+   Ratios (WCAG 2.x): #fb923c is 7.89:1 on #0f172a and 6.46:1 on the code
+   background #1e293b; #9a3412 is 7.31:1 on #ffffff and 6.67:1 on #f1f5f9. */
+:root {
+  --color-accent: #9a3412;
+}
+html.dark {
+  --color-accent: #fb923c;
+}

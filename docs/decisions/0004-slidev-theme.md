@@ -28,3 +28,4 @@ One Slidev theme package for every talk: local Inter and JetBrains Mono, a neutr
 ## Amendments
 
 - 2026-12-15: a sixth layout, `split`, for the maintainer's own slide style: text on the left, an image on the right behind a slanted edge, and an optional logo bottom-left. Underlined words mark the key word of a title, in the accent color. Both came from the maintainer's earlier Divotion talks; the Divotion house style itself is not part of the theme.
+- 2026-12-15: titles use the text color instead of the accent, after the maintainer found blue titles on the dark blue background hard to read ("blue on blue is not really accessible"), even at 8.33:1. Code lines outside a highlight step use the muted color instead of 30% opacity, which measured 2.38:1.
