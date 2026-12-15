@@ -50,6 +50,7 @@ Dark mode:
 | Accent `#38bdf8`    | Background `#0f172a`      | 8.33  |
 | Accent `#38bdf8`    | Code background `#1e293b` | 6.83  |
 | Muted `#cbd5e1`     | Code background `#1e293b` | 9.85  |
+| Code dim `#8b9ab0`  | Code background `#1e293b` | 5.12  |
 | Code text `#e2e8f0` | Code background `#1e293b` | 11.87 |
 | Keyword `#c4b5fd`   | Code background `#1e293b` | 7.92  |
 | String `#86efac`    | Code background `#1e293b` | 10.42 |
@@ -67,6 +68,7 @@ Light mode:
 | Accent `#0369a1`    | Background `#ffffff`      | 5.93  |
 | Accent `#0369a1`    | Code background `#f1f5f9` | 5.42  |
 | Muted `#475569`     | Code background `#f1f5f9` | 6.92  |
+| Code dim `#5b6b80`  | Code background `#f1f5f9` | 4.97  |
 | Code text `#0f172a` | Code background `#f1f5f9` | 16.30 |
 | Keyword `#6d28d9`   | Code background `#f1f5f9` | 6.49  |
 | String `#166534`    | Code background `#f1f5f9` | 6.51  |
@@ -94,7 +96,7 @@ Set with `layout:` in a slide's frontmatter.
 
 Wrap the key word of a title in `<u>` to underline it in the accent color.
 
-Titles use the text color, never the accent, so a title never sits on a background of the same hue. The accent marks underlines, bullet markers and links. In a code block with highlight steps, the lines outside the current step turn the muted color (9.85:1 dark, 6.92:1 light) instead of Slidev's 30% opacity, which fell below 4.5:1.
+Titles use the text color, never the accent, so a title never sits on a background of the same hue. The accent marks underlines, bullet markers and links. In a code block with highlight steps, the lines outside the current step turn a dim color, `--color-code-dim` (5.12:1 dark, 4.97:1 light), instead of Slidev's 30% opacity, which fell below 4.5:1. The lit lines keep their syntax colors and get a bar in the accent color at the left edge, only while other lines are dimmed.
 
 ## Transitions
 
