@@ -424,3 +424,12 @@ Settled by the assistant on 2026-12-15; the maintainer may change them.
 - Slide 29: 47 amendments, as counted in ADR 0008; the audit's own text says "up to 40".
 - Slide 33: the honest coda about dipo breaking stays optional in the speaker notes.
 - Slide 36: no promise about blog part 3, because it is unpublished and has no date.
+
+## Changes while building the slides
+
+Made by the assistant on 2026-12-15 so the slides follow the theme, where a statement slide is one big sentence:
+
+- Slide 5 became a bullets slide with four click steps.
+- Slides 12, 14, 15, 17, 19, 24, 25, 30 and 34 keep one sentence, or two shown one per click; the rest moved to the speaker notes.
+- Slide 26 became two media slides: desktop, then phone. The deck has 37 slides.
+- Slides 9 and 20: long code lines wrapped so they fit the canvas.
