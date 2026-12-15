@@ -433,3 +433,17 @@ Made by the assistant on 2026-12-15 so the slides follow the theme, where a stat
 - Slides 12, 14, 15, 17, 19, 24, 25, 30 and 34 keep one sentence, or two shown one per click; the rest moved to the speaker notes.
 - Slide 26 became two media slides: desktop, then phone. The deck has 37 slides.
 - Slides 9 and 20: long code lines wrapped so they fit the canvas.
+
+## Revision 2: the maintainer's own style
+
+On 2026-12-15 the maintainer shared two earlier Divotion talks as inspiration ("Compound components" and "If It's Not Accessible, It's Not a Design System"). The deck now follows that style. No Divotion house style; the logo appears now and then. Illustrations only at key moments. GIFs and memes are welcome.
+
+- Opening: the story first, in three illustrations without text, then the punchline "You can't put a career in a recipe card." The closing calls back to it.
+- An "About me" slide with a photo: frontend developer, speaker, cooking, once an assistant cook at 18.
+- A running navigation: a three-course menu (starter: the temp cook, main: you are the head chef, dessert: 300 dishes), shown before each act with the current course lit.
+- Setup and punchline with GIFs: the empty skill, guessing, Caveman against JetBrains, the self-approved plate, the 137k lines.
+- A new theme layout, `split`, for text left and an image right behind a slanted edge, with an optional logo. Underlined key words in titles.
+- A thank-you slide with a QR code to the links.
+- The deck has 49 slides; the extra ones are picture and GIF slides that take seconds each.
+
+The images still to make or find are listed in [media.md](media.md), with placeholders in `assets/` until then.

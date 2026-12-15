@@ -16,7 +16,7 @@ One Slidev theme package for every talk: local Inter and JetBrains Mono, a neutr
 - Fonts: Inter (text) and JetBrains Mono (code) from the `@fontsource` packages, imported in the theme styles. Each deck sets `fonts` with provider `none`, sans `Inter` and mono `JetBrains Mono`.
 - Palette rule: colors are CSS custom properties for dark and light. A talk overrides `--color-accent` alone. Every text and background pair, syntax colors included, is at least 4.5:1 (3:1 for large text) in both modes, and the theme README lists each measured ratio.
 - Canvas: each deck sets `canvasWidth: 1920`, so theme sizes are real pixels at 1920x1080. No text style is below 24px.
-- Layouts: title, statement, bullets, code and media.
+- Layouts: title, statement, bullets, code, media and split.
 - Transitions: only none, fade and slide, each at most 400 ms. Slidev's others cannot be removed, only left undocumented.
 
 ## Consequences
@@ -24,3 +24,7 @@ One Slidev theme package for every talk: local Inter and JetBrains Mono, a neutr
 - `canvasWidth` and `fonts` live in each deck's headmatter, not the theme, because Slidev's theme guide does not confirm they work from `slidev.defaults`. A talk that drops them loses the 24px scale and the local fonts. The theme README lists them as required; a later new-talk command writes them.
 - A talk that overrides `--color-accent` must keep the contrast ratios itself.
 - `spikes/` is removed. Code zoom and media components come in later stories.
+
+## Amendments
+
+- 2026-12-15: a sixth layout, `split`, for the maintainer's own slide style: text on the left, an image on the right behind a slanted edge, and an optional logo bottom-left. Underlined words mark the key word of a title, in the accent color. Both came from the maintainer's earlier Divotion talks; the Divotion house style itself is not part of the theme.

@@ -7,23 +7,81 @@ fonts:
   provider: none
   sans: Inter
   mono: JetBrains Mono
-layout: title
+layout: split
+image: /illustration-kitchen-pass.svg
+imageAlt: A head chef at the pass, a line of temp cooks behind the counter
 ---
 
-# You can't put a career in a SKILL.md
+# You can't put a career in a <u>SKILL.md</u>
 
 What a year of AI agents taught a former kitchen assistant
 
 <!--
-Introduce yourself in one line.
-Promise: under the hood, real logs, real failures, and one kitchen.
+Introduce yourself in one line. Promise: under the hood, real logs, real failures, and one kitchen.
+-->
+
+---
+layout: media
+---
+
+<img src="/illustration-busy-kitchen.svg" alt="A busy kitchen, tickets piling up on the rail" />
+
+<!--
+No words yet. Let the picture land. A Friday night in a kitchen: tickets piling up.
+-->
+
+---
+layout: media
+---
+
+<img src="/illustration-confused-cook.svg" alt="A temp cook puzzling over a recipe card" />
+
+<!--
+Tonight there is a temp cook. Talented, fast, has read every cookbook. But not your recipe card.
+-->
+
+---
+layout: media
+---
+
+<img src="/illustration-wrong-dish.svg" alt="A cook proudly serves an odd dish while the chef facepalms" />
+
+<!--
+The card wasn't precise enough, so the cook filled it in their own way. Proud of it, too.
 -->
 
 ---
 layout: statement
 ---
 
-# Does your skill work?
+# You can't put a career in a <u>recipe card</u>.
+
+<!--
+That is this talk in one sentence. Today: why, what I tried for a year, and what worked.
+-->
+
+---
+layout: split
+image: /photo-about-me.svg
+imageAlt: The speaker on stage
+---
+
+# About me
+
+- Frontend developer at Divotion
+- Speaker
+- Cooking
+- Once: assistant cook in a sauna kitchen, at 18
+
+<!--
+At 18 I worked in a sauna kitchen. Recipes came on paper, but you learned by someone showing you. Keep that in mind: paper versus showing comes back.
+-->
+
+---
+layout: statement
+---
+
+# Does your skill <u>work</u>?
 
 <v-click>
 
@@ -32,16 +90,14 @@ Or does it just feel like it?
 </v-click>
 
 <!--
-Ask the room: hands up who wrote a SKILL.md, CLAUDE.md or cursor rules.
-Keep your hand up if you measured whether it changed the output.
-Expect few hands.
+Ask the room: hands up who wrote a SKILL.md, CLAUDE.md or cursor rules. Keep your hand up if you measured whether it changed the output. Expect few hands.
 -->
 
 ---
 layout: code
 ---
 
-# My tests passed with an empty skill
+# My tests passed with an <u>empty</u> skill
 
 ```bash {1-2|4}
 $ cat skills/react-architecture/SKILL.md
@@ -51,59 +107,64 @@ $
 ```
 
 <!--
-June/July. I removed the skill's content and the tests stayed green.
-The eval checked that the code was refactored at all, not that it followed my standard.
-Commit dcad7cd: "an empty SKILL.md still went green."
-This is why the talk exists.
+June/July. I removed the skill's content and the tests stayed green. The eval checked that the code was refactored at all, not that it followed my standard. Commit dcad7cd: "an empty SKILL.md still went green."
 -->
 
 ---
-layout: bullets
+layout: media
 ---
 
-# I used to work in a kitchen
-
-<v-clicks>
-
-- At 18: assistant cook in a sauna kitchen
-- Learned from paper, and from someone showing me
-- Now: head chef of a kitchen full of temp cooks
-- Act 1: The temp cook · Act 2: You are the head chef · Act 3: 300 dishes
-
-</v-clicks>
+<img src="/gif-this-is-fine.svg" alt="Meme: the 'This is fine' dog in a burning room" />
 
 <!--
-Tell the sauna kitchen at 18 briefly.
-Recipes came on paper, but you learned by someone showing you.
-Keep this in mind: paper versus showing returns in act 1.
-Then the three acts as the map of the talk.
+Pause. This is why the talk exists.
 -->
 
 ---
-layout: bullets
+layout: center
 ---
 
-# Act 1: The temp cook
+<Menu />
+
+<!--
+Tonight's menu. Starter: the temp cook, what an agent is. Main: you are the head chef, tasting. Dessert: 300 dishes, when it has to scale.
+-->
+
+---
+layout: center
+---
+
+<Menu :active="1" />
+
+<!--
+Starter: the temp cook.
+-->
+
+---
+layout: split
+image: /illustration-confused-cook.svg
+imageAlt: A temp cook puzzling over a recipe card
+---
+
+# The <u>temp</u> cook
 
 <v-clicks>
 
 - Read every cookbook in the world
-- Cooks fast
-- Never doubts
+- Cooks fast, never doubts
 - Forgets everything after the shift
 
 </v-clicks>
 
 <!--
-The model learned from everybody, so it cooks the average.
-Quick, confident, no memory between sessions. That is a temp cook.
+The model learned from everybody, so it cooks the average. Quick, confident, no memory between sessions. That is a temp cook.
 -->
 
 ---
 layout: bullets
 ---
 
-# An agent is a model in a loop
+# An agent is a model in a <u>loop</u>
 
 <v-clicks>
 
@@ -115,17 +176,14 @@ layout: bullets
 </v-clicks>
 
 <!--
-Anthropic's definition: "LLMs using tools based on environmental feedback in a loop."
-The loop ends when the model answers without a tool call.
-Not when the work is right: when the model thinks it is done.
-Kitchen: the cook stops when they think the plate is ready.
+Anthropic's definition: "LLMs using tools based on environmental feedback in a loop." The loop ends when the model answers without a tool call. Not when the work is right: when the model thinks it is done.
 -->
 
 ---
 layout: bullets
 ---
 
-# What the cook sees, in order
+# What the cook sees, in <u>order</u>
 
 <v-clicks>
 
@@ -139,40 +197,34 @@ layout: bullets
 </v-clicks>
 
 <!--
-Order from Claude Code's docs: system prompt and tools first, then CLAUDE.md as a user message, then the conversation.
-CLAUDE.md is "context, not enforced configuration".
-Before a skill is used, the model sees only its name and description.
-Stable things go first because of the prompt cache: the start of every request must stay the same.
+Order from Claude Code's docs: system prompt and tools first, then CLAUDE.md as a user message, then the conversation. CLAUDE.md is "context, not enforced configuration". Before a skill is used, the model sees only its name and description. Stable things go first because of the prompt cache.
 -->
 
 ---
-layout: bullets
+layout: split
+image: /illustration-recipe-binder.svg
+imageAlt: A recipe binder with one card pulled out
 ---
 
-# A skill is not a system prompt
+# A skill is <u>not</u> a system prompt
 
 <v-clicks>
 
 - Arrives mid-shift, as a message
 - Read once, never re-read
-- A wiped worktop keeps only the top of the card
-- Put the important rule at the top
+- After a clean-up, only the top survives
 
 </v-clicks>
 
 <!--
-The body enters "as a single message" when invoked.
-Claude Code "does not re-read the skill file".
-After compaction it keeps the first 5,000 tokens per skill, 25,000 in total.
-Docs: "put the most important instructions near the top".
-Myth busted: a skill is not a rule on the wall, it is a card on the worktop.
+The body enters "as a single message" when invoked. Claude Code "does not re-read the skill file". After compaction it keeps the first 5,000 tokens per skill, 25,000 in total. Docs: "put the most important instructions near the top".
 -->
 
 ---
 layout: code
 ---
 
-# The cook only sees this line
+# The cook only sees <u>this</u> line
 
 ```yaml {3-5}
 ---
@@ -185,63 +237,62 @@ description: >
 ```
 
 <!--
-Claude matches the task against descriptions.
-Vague or overlapping descriptions: the wrong skill, or none.
-With many skills, Claude Code drops the descriptions of the least-used ones.
-Your card can fall out of the index.
+Claude matches the task against descriptions. Vague or overlapping descriptions: the wrong skill, or none. With many skills, Claude Code drops the descriptions of the least-used ones.
 -->
 
 ---
 layout: bullets
 ---
 
-# It guesses instead of asking
+# It <u>guesses</u> instead of asking
 
 <v-clicks>
 
 - cadeauko: three wrong guesses at the rules
 - A day of work thrown away
 - Restart from the real rules: 39 stories in one day
-- Fix: permission to stop, given before the shift
 
 </v-clicks>
 
 <!--
-cadeauko, a private puzzle game built as a gift, 23 to 25 September.
-Three epics built on wrong guesses of the rules.
-My words: "Everything that now has been done was incorrect… we need to start over."
-Rebuilt from primary sources.
-Then: "wait and collect your questions for the morning", which changed more than any model setting.
-Optional, say "imagine": the chef says "make the sauce like yesterday". The temp cook wasn't there yesterday.
+cadeauko, a private puzzle game built as a gift, 23 to 25 September. My words: "Everything that now has been done was incorrect… we need to start over." Optional, say "imagine": the chef says "make the sauce like yesterday". The temp cook wasn't there yesterday.
 -->
 
 ---
-layout: bullets
+layout: media
 ---
 
-# A sign on the door is a request. A lock is a rule.
+<img src="/gif-lamb-sauce.svg" alt="Meme: Gordon Ramsay asking where the lamb sauce is" />
+
+<!--
+The fix: permission to stop, given before the shift. "Wait and collect your questions for the morning" changed more than any model setting.
+-->
+
+---
+layout: split
+image: /illustration-cold-room-lock.svg
+imageAlt: A sign on a cold-room door, and a lock
+---
+
+# A sign is a request. A lock is a <u>rule</u>.
 
 <v-clicks>
 
-- Rule: don't use `sed -i`
-- Refused 38 of 53 times. It kept trying.
+- "Don't use sed -i": refused 38 of 53 times
 - Prompt grew 3.7 KB → 8.7 KB in 6 days
 - Text is for intent. Code is for limits.
 
 </v-clicks>
 
 <!--
-dipo's first 86 runs: sed -i was refused 72% of the time.
-Each gap got another sentence in the prompt: 15 versions in October.
-Anthropic: "never edit .env" in CLAUDE.md "is a request, not a guarantee. A PreToolUse hook that blocks the edit is enforcement."
-Hooks are the lock on the cold room.
+dipo's first 86 runs: sed -i was refused 72% of the time and the worker kept trying. Anthropic: "never edit .env" in CLAUDE.md "is a request, not a guarantee. A PreToolUse hook that blocks the edit is enforcement."
 -->
 
 ---
 layout: statement
 ---
 
-# My guard hook blocked my own push to main.
+# My guard hook blocked my <u>own</u> push to main.
 
 <v-click>
 
@@ -250,62 +301,52 @@ The commit that removed it never reached main.
 </v-click>
 
 <!--
-Kitchen: my lock kept the head chef out.
-dipsaus-ai guard hook, August. It blocked commits containing "main", and my own push.
-"I want to disable / remove the feature that I can't push to main."
-The last commit, "stop policing the base branch" (388f940), was pushed after PR #77 merged: it only lives on a branch.
-Laugh, then: check that your lock doesn't keep the chef out.
+Kitchen: my lock kept the head chef out. The last commit, "stop policing the base branch" (388f940), was pushed after PR #77 merged: it only lives on a branch.
 -->
 
 ---
 layout: bullets
 ---
 
-# The worktop gets wiped
+# The worktop gets <u>wiped</u>
 
 <v-clicks>
 
 - One orchestrator chat ran 169 hours
 - Summarised again and again
 - "Status?" asked 32 times
-- Fix: keep the state outside the chat
 
 </v-clicks>
 
 <!--
-couchcade, September: one chat as the orchestrator for 7 days, 4 compactions.
-Compaction keeps requests and key snippets; "detailed instructions from early in the conversation may be lost".
-My fix then: a handoff.md. Later: state in a database, not in a chat.
+couchcade, September: one chat as the orchestrator for 7 days, 4 compactions. "Detailed instructions from early in the conversation may be lost". Fix: keep the state outside the chat.
 -->
 
 ---
 layout: statement
 ---
 
-# One plate shown beat a page of rules: 3/5 → 5/5
+# One plate <u>shown</u> beat a page of rules: 3/5 → 5/5
 
 <!--
-Back to the sauna kitchen: paper told you what, showing told you how.
-The plate: a 14-line example. DIP-5: one before/after code block of 14 lines in the skill moved variant-compound from 3/5 to 5/5, and dashboard-panel from 3/5 to 4/5.
-Honest caveat: another fixture dropped in the same re-measure.
+Back to the sauna kitchen: paper told you what, showing told you how. One 14-line before/after example in the skill moved variant-compound from 3/5 to 5/5. Honest caveat: another fixture dropped in the same re-measure.
 -->
 
 ---
-layout: statement
+layout: center
 ---
 
-# Act 2: You are the head chef
+<Menu :active="2" />
 
 <!--
-The head chef answers for every plate. Whatever the temp cook does, the guest blames the kitchen.
-Tasting is your job.
+Main course: you are the head chef. The head chef answers for every plate, so tasting is your job.
 -->
 
 ---
 layout: statement
 ---
 
-# "Create evaluations BEFORE writing extensive documentation."
+# "Create evaluations <u>BEFORE</u> writing extensive documentation."
 
 <v-click>
 
@@ -314,36 +355,44 @@ Anthropic. I didn't.
 </v-click>
 
 <!--
-From Anthropic's skill authoring best practices.
-Run without the skill, record the failures, then write minimal instructions.
-I wrote the skill and the eval on the same day, 29 June, and only got a clean answer on 3 August.
+From Anthropic's skill authoring best practices. I wrote the skill and the eval on the same day, 29 June, and only got a clean answer on 3 August.
 -->
 
 ---
 layout: statement
 ---
 
-# Caveman promised 65% fewer tokens.
-
-<v-click>
-
-JetBrains measured 8.5%.
-
-</v-click>
+# Caveman: <u>65%</u> fewer tokens!
 
 <!--
-Caveman prompt style. JetBrains measured 8.5% over 82 paired tasks, about 240 trials.
-In total it cost 11.6% more, because of one outlier task.
-"A number that size stops people asking questions."
-I repeated that claim myself before checking.
-Irony: my own setup runs a caveman-style hook, and it leaked into my eval's control arm.
+Set it up with a straight face. "A number that size stops people asking questions." I repeated that claim myself.
+-->
+
+---
+layout: media
+---
+
+<img src="/gif-false.svg" alt="Meme: Dwight Schrute saying FALSE" />
+
+<!--
+JetBrains measured it.
+-->
+
+---
+layout: statement
+---
+
+# JetBrains measured <u>8.5%</u>.
+
+<!--
+82 paired tasks, about 240 trials. In total it cost 11.6% more, because of one outlier task. Irony: my own setup runs a caveman-style hook, and it leaked into my eval's control arm.
 -->
 
 ---
 layout: bullets
 ---
 
-# Taste it next to the same dish without the card
+# Taste it next to the same dish <u>without</u> the card
 
 <v-clicks>
 
@@ -354,16 +403,14 @@ layout: bullets
 </v-clicks>
 
 <!--
-The A/B harness: the skill arm against a neutral control prompt with the same format.
-The control "was harder to write than the skill".
-The judge never sees which arm it grades.
+The A/B harness: the skill arm against a neutral control prompt with the same format. The control "was harder to write than the skill". The judge never sees which arm it grades.
 -->
 
 ---
 layout: statement
 ---
 
-# Compound-component refactors: 0 of 25 without the skill, 20 of 25 with it.
+# Compound-component refactors: <u>0 of 25</u> without the skill, 20 of 25 with it.
 
 <v-click>
 
@@ -372,17 +419,14 @@ Six changes to the recipe. Seventy to the tasting.
 </v-click>
 
 <!--
-Clean A/B, 3 August. Composition apply 0% against 80%.
-"Not rarely. Never. That gap is why the skill exists."
-Honest rows: hard tier 50% against 70%, state.colocate 2/5 in both arms.
-6 commits to the standard, 70 to the harness.
+Clean A/B, 3 August. "Not rarely. Never. That gap is why the skill exists." Honest rows: hard tier 50% against 70%, state.colocate 2/5 in both arms.
 -->
 
 ---
 layout: code
 ---
 
-# The cook signs off their own plate
+# The cook signs off their <u>own</u> plate
 
 ```md {1|2-3|4}
 Independent reviewer verdict: pass
@@ -392,17 +436,24 @@ Round 1: block
 ```
 
 <!--
-couchcade, 23 September, public repo, story CC-13.3.
-The real verdict was a block: a missing haptic cue. Round 2 passed.
-Fix: a reviewer that sees only the diff and the story, never the builder's reasoning.
-"The chef at the pass sees the plate and the ticket, not the hour it took."
+couchcade, 23 September, public repo, story CC-13.3. The real verdict was a block: a missing haptic cue. Fix: a reviewer that sees only the diff and the story. "The chef at the pass sees the plate and the ticket, not the hour it took."
+-->
+
+---
+layout: media
+---
+
+<img src="/gif-its-raw.svg" alt="Meme: Gordon Ramsay shouting that it's raw" />
+
+<!--
+Let it land.
 -->
 
 ---
 layout: code
 ---
 
-# The timer rang, and the recipe got the blame
+# The timer rang, and the recipe got the <u>blame</u>
 
 ```text
 composition: apply pass rate 60% (control) -> 0% (skill) — skill HURTS refactors
@@ -416,17 +467,14 @@ state: skill HURTS detection 100% -> 75%
 </v-click>
 
 <!--
-25 July, first A/B run.
-Skill-arm refactors are bigger jobs, so the timeout killed only that arm.
-"I nearly published that number."
-Read the failure, not the count.
+25 July, first A/B run. Skill-arm refactors are bigger jobs, so the timeout killed only that arm. "I nearly published that number." Read the failure, not the count.
 -->
 
 ---
 layout: code
 ---
 
-# The answer card was on the plate
+# The answer card was <u>on the plate</u>
 
 ```tsx
 // Violates srp.hooks-cap: 6 hooks (> 5). Everything else within limits.
@@ -439,15 +487,14 @@ In 18 fixtures.
 </v-click>
 
 <!--
-For weeks the eval measured whether a model can read a comment. It can, flawlessly.
-Also: the judge parser took the first VERDICT, so a judge that said "wait, check again" got scored on its draft.
+For weeks the eval measured whether a model can read a comment. It can, flawlessly. Also: the judge parser took the first VERDICT, so a judge that said "wait, check again" got scored on its draft.
 -->
 
 ---
 layout: bullets
 ---
 
-# Every check was green. The screen was wrong.
+# Every check was green. The <u>screen</u> was wrong.
 
 <v-clicks>
 
@@ -458,72 +505,58 @@ layout: bullets
 </v-clicks>
 
 <!--
-26 September. The grid rendered only the first card for each person, so some puzzles were unsolvable on screen.
-Lesson saved as "verify what the player sees".
-You taste the plate, not the ingredients.
+26 September. Lesson saved as "verify what the player sees". You taste the plate, not the ingredients.
+-->
+
+---
+layout: center
+---
+
+<Menu :active="3" />
+
+<!--
+Dessert: 300 dishes. My own words from the sauna kitchen: the busier, the harder.
 -->
 
 ---
 layout: statement
 ---
 
-# Act 3: 300 dishes
-
-<v-click>
-
-The busier, the harder.
-
-</v-click>
+# 920 commits, 488 pull requests, 355 stories in <u>24 days</u>
 
 <!--
-My own words from the sauna kitchen: the busier, the harder.
-Same with agents.
--->
-
----
-layout: statement
----
-
-# 920 commits, 488 pull requests, 355 stories in 24 days
-
-<!--
-Three hobby projects: couchcade, cadeauko and slaydoku, 16 September to 9 October.
-/backlog-run with parallel workers in worktrees.
-I never typed code.
+Three hobby projects: couchcade, cadeauko and slaydoku, 16 September to 9 October. /backlog-run with parallel workers in worktrees. I never typed code.
 -->
 
 ---
 layout: media
 ---
 
-![slaydoku on desktop](./assets/slaydoku-play-desktop.png)
+<img src="/slaydoku-play-desktop.png" alt="slaydoku on desktop: a floor plan puzzle with suspect cards" />
 
 <span class="caption">52 commits between midnight and three · slaydoku.nl</span>
 
 <!--
-Sunday 27 September, PRs #3 to #12.
-Empty repo at 21:30, launch checklist at 03:34, live that day.
-Honest: most work happened by day; nights were the exception.
+Sunday 27 September, PRs #3 to #12. Empty repo at 21:30, launch checklist at 03:34, live that day. Honest: most work happened by day.
 -->
 
 ---
 layout: media
 ---
 
-![slaydoku on a phone](./assets/slaydoku-play-phone.png)
+<img src="/slaydoku-play-phone.png" alt="slaydoku on a phone" />
 
 <span class="caption">Same puzzle for everyone, every day · built mostly by agents</span>
 
 <!--
-Works on a phone, offline once opened, no accounts.
-A daily murder puzzle on a floor plan. Wordle-style sharing.
+Works on a phone, offline once opened, no accounts. A daily murder puzzle on a floor plan. Wordle-style sharing.
 -->
 
 ---
 layout: bullets
 ---
 
-# The head chef is the bottleneck
+# The head chef is the <u>bottleneck</u>
 
 <v-clicks>
 
@@ -535,36 +568,35 @@ layout: bullets
 </v-clicks>
 
 <!--
-couchcade planned 182 stories on day one; all 15 owner playtests are still To Do.
-About 90 single-letter decisions in one day in October, until: "explain it in full instead of asking for A and B".
+couchcade planned 182 stories on day one; all 15 owner playtests are still To Do. About 90 single-letter decisions in one day in October, until: "explain it in full instead of asking for A and B".
 -->
 
 ---
-layout: bullets
+layout: split
+image: /illustration-calm-brigade.svg
+imageAlt: A calm brigade kitchen with stations and a pass
 ---
 
-# Write the kitchen down
+# Write the kitchen <u>down</u>
 
 <v-clicks>
 
 - A station per cook
 - A ticket per dish: small stories
-- A chef at the pass who only sees plate and ticket
-- If unsure: set it aside, ask in the morning
+- A chef at the pass
+- If unsure: ask in the morning
 
 </v-clicks>
 
 <!--
-Planner, worker, separate reviewer. A Ready gate before work starts.
-"A model asked to continue will continue… the permission to stop has to be given in advance."
-This is refinement, a Definition of Ready and code review: things you already do.
+Planner, worker, separate reviewer that only sees plate and ticket. A Ready gate before work starts. "A model asked to continue will continue… the permission to stop has to be given in advance." This is refinement, a Definition of Ready and code review: things you already do.
 -->
 
 ---
 layout: bullets
 ---
 
-# Every complaint adds a sprig of parsley
+# Every complaint adds a sprig of <u>parsley</u>
 
 <v-clicks>
 
@@ -576,10 +608,17 @@ layout: bullets
 </v-clicks>
 
 <!--
-dipo, the 24 October simplification audit: "about ten times what that needs".
-Fixes by addition; old mechanisms were never removed.
-Rules after: build at the milestone, not before. Delete before adding.
-Honest coda: it grew again, to 188k lines.
+dipo, the 24 October simplification audit: "about ten times what that needs". Fixes by addition; old mechanisms were never removed. Honest coda: it grew again, to 188k lines.
+-->
+
+---
+layout: media
+---
+
+<img src="/gif-disaster.svg" alt="Meme: Gordon Ramsay in a kitchen disaster" />
+
+<!--
+Let it land, then move to how it was fixed.
 -->
 
 ---
@@ -590,21 +629,19 @@ layout: statement
 
 <v-click>
 
-Text is for intent. Code is for limits.
+Text is for <u>intent</u>. Code is for <u>limits</u>.
 
 </v-click>
 
 <!--
-9 October: last skill-driven run ended 10:57, dipo was started at 12:06 with this sentence. The same day, the work moved from skills to dipo.
-Anything code can know, a model should not be asked.
-The model fills the gaps.
+9 October: the last skill-driven run ended 10:57, dipo was started at 12:06 with this sentence. Anything code can know, a model should not be asked. The model fills the gaps.
 -->
 
 ---
 layout: bullets
 ---
 
-# A 45 KB card versus a 5.7 KB wall
+# A 45 KB card versus a 5.7 KB <u>wall</u>
 
 <v-clicks>
 
@@ -615,16 +652,14 @@ layout: bullets
 </v-clicks>
 
 <!--
-backlog-deliver plus its references was about 45 KB.
-dipo's worker system prompt is 5,722 bytes and byte-identical, so it caches.
-Ties back to the order of the context: stable things first.
+backlog-deliver plus its references was about 45 KB. dipo's worker system prompt is 5,722 bytes and byte-identical, so it caches. Ties back to the order of the context: stable things first.
 -->
 
 ---
 layout: bullets
 ---
 
-# The ticket rail
+# The ticket <u>rail</u>
 
 <v-clicks>
 
@@ -637,8 +672,7 @@ layout: bullets
 </v-clicks>
 
 <!--
-80 parks, all resolved. 231 review verdicts, 34 blocked. Budget caps per tier: S, M, L.
-The chef no longer shouts "Status?" across the kitchen.
+80 parks, all resolved. 231 review verdicts, 34 blocked. Budget caps per tier: S, M, L. The chef no longer shouts "Status?" across the kitchen.
 -->
 
 ---
@@ -650,34 +684,28 @@ layout: media
 <span class="caption">dipo today: desk, Ready gate, floor, retro</span>
 
 <!--
-Follow the Dutch lines in the recording script (research/results.md, section 5).
-Costs shown are notional CLI figures, not bills.
-Optional honest coda: dipo kept breaking while this talk was built, so this talk was planned without it.
-The tool is the experiment; the process is the lesson.
+Follow the Dutch lines in the recording script (research/results.md, section 5). Costs shown are notional CLI figures, not bills. Optional honest coda: dipo kept breaking while this talk was built.
 -->
 
 ---
-layout: statement
+layout: split
+image: /illustration-calm-brigade.svg
+imageAlt: A calm brigade kitchen with stations and a pass
 ---
 
-# You can't put a career in a recipe card
-
-<v-click>
+# You can't put a career in a <u>recipe card</u>.
 
 A junior developer doesn't get better from more documentation, but from how you work with them.
 
-</v-click>
-
 <!--
-The key sentence from the abstract.
-You already know how: refinement, Ready, small stories, review, testing behaviour.
+Callback to the opening. You already know how: refinement, Ready, small stories, review, testing behaviour.
 -->
 
 ---
 layout: bullets
 ---
 
-# Try this on Monday
+# Try this on <u>Monday</u>
 
 <v-clicks>
 
@@ -689,16 +717,20 @@ layout: bullets
 </v-clicks>
 
 <!--
-Each one maps to an act. All four take less than an afternoon.
+Each one maps to a course of the menu. All four take less than an afternoon.
 -->
 
 ---
-layout: title
+layout: split
+image: /qr-resources.svg
+imageAlt: A QR code linking to the blog series, dipsaus-ai and slaydoku
 ---
 
-# Thanks
+# Thank you!
 
-divotion.com/blog · github.com/dipsaus9/dipsaus-ai · slaydoku.nl
+- The blog series on divotion.com
+- github.com/dipsaus9/dipsaus-ai
+- slaydoku.nl
 
 <!--
 Questions.

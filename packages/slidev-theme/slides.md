@@ -65,3 +65,14 @@ layout: media
 <img src="/photo.svg" alt="A placeholder photo" />
 
 <span class="caption">Caption with source and license credit</span>
+
+---
+layout: split
+image: /photo.svg
+imageAlt: A placeholder photo
+---
+
+# Text left, <u>image</u> right
+
+- At most three short bullets
+- The image sits behind a slanted edge

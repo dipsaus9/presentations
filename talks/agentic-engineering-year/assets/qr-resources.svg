@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<rect width="1200" height="1200" fill="#1e293b"/>
+<rect x="24" y="24" width="1152" height="1152" fill="none" stroke="#38bdf8" stroke-width="6" stroke-dasharray="24 16"/>
+<text x="600.0" y="600.0" fill="#f1f5f9" font-family="Inter, sans-serif" font-size="44" text-anchor="middle">QR: links to blogs, dipsaus-ai, slaydoku</text>
+<text x="600.0" y="664.0" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="32" text-anchor="middle">placeholder, replace with qr-resources.png/.gif</text>
+</svg>

@@ -15,7 +15,7 @@ The base rules for every talk. Each talk also names one audience profile from `d
 - One focal point per slide; leave empty space around it.
 - Align elements to a shared grid and keep margins equal on all slides.
 - Keep text away from the slide edges so a projector does not crop it.
-- Reuse the same few layouts (title, statement, bullets, code, media) across the talk.
+- Reuse the same few layouts (title, statement, bullets, code, media, split) across the talk.
 
 ## Typography
 
