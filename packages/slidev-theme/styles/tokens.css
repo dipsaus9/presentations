@@ -6,6 +6,7 @@
   --color-accent: #0369a1;
   --color-code-bg: #f1f5f9;
   --color-code-fg: #0f172a;
+  --color-code-dim: #5b6b80;
   --color-syntax-keyword: #6d28d9;
   --color-syntax-string: #166534;
   --color-syntax-number: #9a3412;
@@ -21,6 +22,7 @@ html.dark {
   --color-accent: #38bdf8;
   --color-code-bg: #1e293b;
   --color-code-fg: #e2e8f0;
+  --color-code-dim: #8b9ab0;
   --color-syntax-keyword: #c4b5fd;
   --color-syntax-string: #86efac;
   --color-syntax-number: #fdba74;

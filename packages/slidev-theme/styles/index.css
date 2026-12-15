@@ -113,13 +113,29 @@ html.dark {
   font-size: var(--size-code);
 }
 
-/* Lines outside the current highlight step. Slidev fades them to 30% opacity, which
-   drops below 4.5:1; a flat muted color keeps them readable in both modes instead. */
+/* Highlight steps. Every line spans the block, so a marked line can carry a bar at the
+   left edge without its text moving. */
+.slidev-code .line {
+  display: inline-block;
+  width: calc(100% + 2 * var(--slidev-code-padding));
+  margin: 0 calc(-1 * var(--slidev-code-padding));
+  padding: 0 var(--slidev-code-padding);
+}
+
+/* Lines outside the current step. Slidev fades them to 30% opacity, which drops below
+   4.5:1; a flat dim color stays readable (5.1:1 dark, 5.0:1 light) yet clearly quieter
+   than the lit lines (11.9:1), which keep their syntax colors. */
 .slidev-code .slidev-code-dishonored {
   opacity: 1;
 }
 .slidev-code .slidev-code-dishonored span {
-  color: var(--color-muted) !important;
+  color: var(--color-code-dim) !important;
+}
+
+/* The lit lines get an accent bar, but only while some lines are dimmed, so a block
+   without steps, or on its final "all" step, looks plain. */
+.slidev-code:has(.slidev-code-dishonored) .slidev-code-highlighted {
+  box-shadow: inset 6px 0 0 var(--color-accent);
 }
 
 .slidev-code-line-numbers .slidev-code code .line::before {

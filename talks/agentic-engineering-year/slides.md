@@ -117,7 +117,7 @@ layout: code
 
 # A review comment I keep <u>writing</u>
 
-```tsx {1-2|4-9|all}
+```tsx {1-2|5-8|all}
 <MetricCard variant="kpi" label="Orders today" value={132} delta={-4} />
 <MetricCard variant="trend" label="Weekly sales" value={4800} points={[3, 5, 8]} />
 
