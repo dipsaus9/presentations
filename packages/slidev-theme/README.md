@@ -90,6 +90,9 @@ Set with `layout:` in a slide's frontmatter.
 - `bullets`: a heading and at most six bullets.
 - `code`: a heading and a code block, with highlight steps.
 - `media`: an image or video with a caption.
+- `split`: a heading and short text on the left, an image on the right behind a slanted edge. Frontmatter: `image` (path) and `imageAlt` (required with an image), `logo` (optional path, shown bottom-left).
+
+Wrap the key word of a title in `<u>` to underline it in the accent color.
 
 ## Transitions
 
