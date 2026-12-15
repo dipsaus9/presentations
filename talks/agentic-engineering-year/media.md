@@ -40,6 +40,6 @@ You supply these. Note the source (for example a Giphy link) in `assets/credits.
 
 | File            | Slide                      | What                                                                                                                                              |
 | --------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `qr-resources`  | Thank you                  | A QR code to one page with the links. Decide the target, then generate it.                                                                        |
+| `qr-resources`  | Thank you                  | A QR code to the maintainer's Linktree (decided 2026-12-15). The URL is still open; the placeholder stays until then.                             |
 | `dipo-tour.mp4` | dipo today                 | The recording, from the script in [research/results.md](research/results.md) section 5.                                                           |
 | Divotion logo   | Title, About me, Thank you | An SVG or PNG of the logo for a dark background, as `divotion-logo.svg`; the `split` layout shows it bottom-left with `logo: /divotion-logo.svg`. |

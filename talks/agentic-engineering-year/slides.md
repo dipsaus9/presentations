@@ -723,7 +723,7 @@ Each one maps to a course of the menu. All four take less than an afternoon.
 ---
 layout: split
 image: /qr-resources.svg
-imageAlt: A QR code linking to the blog series, dipsaus-ai and slaydoku
+imageAlt: A QR code to the speaker's Linktree
 ---
 
 # Thank you!
