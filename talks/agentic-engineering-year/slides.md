@@ -200,6 +200,91 @@ This is my opinion, not the model's output: the parent owns the shell, every reg
 -->
 
 ---
+layout: code
+---
+
+# Nine props to show one <u>sentence</u>
+
+```tsx {all|4|2,3,5-10}
+<DashboardPanel
+  title="Picking errors"
+  subtitle=""
+  bodyText="No picking errors today."
+  footerNote=""
+  showHeader={false}
+  showFooter={false}
+  collapsible={false}
+  density="compact"
+  onToggleCollapse={() => {}}
+/>
+```
+
+<!--
+Second fixture: composition/dashboard-panel, the real Demo.tsx. The component takes title, subtitle, body, footer, three show/hide flags, a density and a callback, and keeps its own collapsed state. This is the compact caller: one sentence of content, eight props to switch the rest off. Every new region means a new flag on every caller.
+-->
+
+---
+layout: code
+---
+
+# The caller <u>composes</u> the panel
+
+```tsx {1-8|10-12|all}
+<Panel onToggleCollapse={setStatus}>
+  <Panel.Header>
+    <Panel.Title>Open orders</Panel.Title>
+    <Panel.Subtitle>Updated every minute</Panel.Subtitle>
+    <Panel.CollapseButton />
+  </Panel.Header>
+  <Panel.Body>14 orders waiting for picking.</Panel.Body>
+</Panel>
+
+<Panel>
+  <Panel.Body>No picking errors today.</Panel.Body>
+</Panel>
+```
+
+<v-click>
+
+No header? Don't write one. No flag needed.
+
+</v-click>
+
+<!--
+My version. The full panel and the compact panel are the same parts, composed differently. showHeader, showFooter and density are gone: what is not written does not render. The footer is left out here for space; it is one more part. Only the collapse behaviour is shared, and that lives in the parent.
+-->
+
+---
+layout: code
+---
+
+# Only the <u>state</u> is shared
+
+```tsx {1-2|3-6|7-11|13-16}
+function Panel({ children, onToggleCollapse }: PanelProps) {
+  const [collapsed, setCollapsed] = useState(false);
+  const toggle = () => {
+    setCollapsed(!collapsed);
+    onToggleCollapse?.(!collapsed);
+  };
+  return (
+    <PanelContext value={{ collapsed, toggle }}>
+      <section className="panel">{children}</section>
+    </PanelContext>
+  );
+}
+
+function PanelBody({ children }: PropsWithChildren) {
+  const { collapsed } = usePanel();
+  return collapsed ? null : <p className="panel-body">{children}</p>;
+}
+```
+
+<!--
+Same recipe as the Tabs in my compound components talk: the parent owns the state, puts it in context, and each part reads only what it needs through a hook that throws outside a Panel. CollapseButton calls toggle, Body hides itself when collapsed. That is state, not configuration: the caller never passes a flag for it.
+-->
+
+---
 layout: bullets
 ---
 
@@ -357,6 +442,27 @@ layout: bullets
 
 <!--
 Sources in dipsaus-ai: tests/eval/README.md "The A/B answer" (3 August), tests/eval/baseline (12 August), DIP-2.11 notes for the delete-a-rule check (24 July). The third line is the one I like most: it proves the skill is actually read. Honest rows: state detection dips with the skill (88% against 93%), and the hard multi-file fixtures pass less often with it (50% against 70%).
+-->
+
+---
+layout: code
+---
+
+# It got the parts. Not the <u>point</u>.
+
+```text
+This is show/hide flag logic just relocated behind
+context instead of props — same soup, moved bowl.
+```
+
+<v-click>
+
+tsc green. Tests green. Caps green. Only the judge said no.
+
+</v-click>
+
+<!--
+The dashboard panel, skill arm, 3 August, run 5. The model built Header, Subtitle, Body and Footer, then moved density into context and let Subtitle hide itself when density was compact. Every mechanical gate passed. The judge, a second model with my rubric, caught it in one sentence. Honest detail: that was one judge vote; the other two timed out. The other four runs passed. The judge also objected to Body hiding itself when collapsed; there I disagree, that is shared state, the same as a tab panel. Grading taste needs a taster, and the taster needs a rubric you agree with.
 -->
 
 ---
