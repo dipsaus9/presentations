@@ -447,3 +447,12 @@ On 2026-12-15 the maintainer shared two earlier Divotion talks as inspiration ("
 - The deck has 49 slides; the extra ones are picture and GIF slides that take seconds each.
 
 The images still to make or find are listed in [media.md](media.md), with placeholders in `assets/` until then.
+
+## Revision 3: the experiment before the menu
+
+On 2026-12-15 the maintainer asked to slow down between "Does your skill work?" and "My tests passed with an empty skill". The opening now follows blog part 2: the assumption, the approach, the test, then the results, with real prompts, skill text and React code from dipsaus-ai.
+
+- New slides: "I know what good React looks like" (the assumption), the `MetricCard` fixture from `composition/variant-compound/Bad.tsx`, the compound API it should become, the interview that wrote the skill, the `comp.variant-compound` rule from SKILL.md, the fixture folder, the `claude -p` call and apply prompt, "So I stopped gating and started measuring", and "What the exam said".
+- Act 2 lost "Taste it next to the same dish without the card" and the "0 of 25 without the skill" statement: the A/B now lives in the opening.
+- The control arm's composition apply rate (0% in the 3 August report) is left off the slides. In that report all 25 control composition runs passed every deterministic check and failed only because each judge vote hit a session usage limit, so the judge never graded them. See the correction in [act-2-the-head-chef.md](research/act-2-the-head-chef.md).
+- The deck has 56 slides.

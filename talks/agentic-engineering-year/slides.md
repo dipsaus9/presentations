@@ -94,6 +94,168 @@ Ask the room: hands up who wrote a SKILL.md, CLAUDE.md or cursor rules. Keep you
 -->
 
 ---
+layout: bullets
+---
+
+# I know what good React <u>looks</u> like
+
+<v-clicks>
+
+- Design systems and compound components: blogs, talks
+- The same review comments, a hundred times
+- So I can write that down. Right?
+
+</v-clicks>
+
+<!--
+The assumption, June 2026. Blog part 2: "I should know what good React looks like, which is the only reason I can be the examiner at all." I wrote about compound components in 2024 ("Breaking up is hard to do"). If I can mark it by hand, I can hand it to a model. That was the bet.
+-->
+
+---
+layout: code
+---
+
+# A review comment I keep <u>writing</u>
+
+```tsx {1-2|4-9|all}
+<MetricCard variant="kpi" label="Orders today" value={132} delta={-4} />
+<MetricCard variant="trend" label="Weekly sales" value={4800} points={[3, 5, 8]} />
+
+function MetricCard({ variant, label, value, delta, points }: Props) {
+  if (variant === "kpi") {
+    return <section className="metric-card--kpi">…</section>;
+  }
+  return <section className="metric-card--trend">…</section>;
+}
+```
+
+<v-click>
+
+One prop decides what renders. Make it a compound component.
+
+</v-click>
+
+<!--
+This is a real test fixture from my eval, trimmed: composition/variant-compound/Bad.tsx. Every new shape adds another branch, and callers pass props half the shapes ignore: delta only matters for kpi, points only for trend. Everybody here has seen this card. I have written this exact review comment a hundred times.
+-->
+
+---
+layout: code
+---
+
+# What I want <u>back</u>
+
+```tsx
+<MetricCard.Kpi label="Orders today" value={132} delta={-4} />
+<MetricCard.Trend label="Weekly sales" value={4800} points={[3, 5, 8]} />
+```
+
+<v-click>
+
+No `variant` prop left. A third shape touches nothing that exists.
+
+</v-click>
+
+<!--
+The caller picks the shape; no prop selects it. This is the API the model produced with my skill, on 3 August. The second bullet is the judge's own wording: "Adding a third shape needs zero edits to Kpi or Trend code paths."
+-->
+
+---
+layout: bullets
+---
+
+# Step 1: Claude <u>interviewed</u> me
+
+<v-clicks>
+
+- An interview skill, one question at a time
+- I brought the patterns, Claude wrote them out
+- I pushed back until each example read like my review
+- 156 lines, 20 rules
+
+</v-clicks>
+
+<!--
+I did not sit down and write it. A grill-me style interview: Claude asks, I answer, Claude drafts, I correct. Several rounds. I cut a whole "low" severity tier: every rule in it was one I would never raise in a real review, and a standard with optional advice teaches the model that some instructions are optional.
+-->
+
+---
+layout: code
+---
+
+# My review comment, as a <u>rule</u>
+
+```md {3|4-6|7}
+### 2. Compound components & composition
+
+- **Variant switching**: report `comp.variant-compound` only when
+  an enum-like discriminator prop (`variant="kpi" | "trend"`)
+  selects between distinct shapes of a component reused in
+  2+ shapes; the fix is one compound part-set per shape. **[med]**
+```
+
+<v-click>
+
+"Does too much" is an opinion. `comp.variant-compound` on `Bad.tsx` is a claim you can score.
+
+</v-click>
+
+<!--
+Straight from skills/react-architecture/SKILL.md, re-wrapped for the slide. Every rule has a stable id in four families: srp, boundary, comp, state. The ids are what made everything after this measurable. Hard caps too: 150 lines, 5 hooks, 6 props, 2 effects, JSX depth 5.
+-->
+
+---
+layout: code
+---
+
+# Step 2: an <u>exam</u> for the skill
+
+```text {1|2-4|5|6|all}
+fixtures/composition/variant-compound/
+├── Bad.tsx            the component I would flag
+├── Demo.tsx           how it is used today
+├── behavior.test.tsx  what it must keep doing
+├── expected.json      my answer key
+└── Good.tsx           clean code: must stay silent
+```
+
+<v-click>
+
+25 of these. Every one is a review I have written for real.
+
+</v-click>
+
+<!--
+Three checks per fixture. Review: find every violation in Bad.tsx. Precision: report nothing in Good.tsx, because a skill that shouts at clean code is its own failure. Apply: refactor Bad.tsx so the behaviour test still passes and the result looks like what I would write. The model never sees Good.tsx. Five runs per fixture: one run is an anecdote, five is a rate.
+-->
+
+---
+layout: code
+---
+
+# Step 3: the <u>prompts</u>
+
+```bash
+claude -p --model claude-sonnet-5 \
+  --append-system-prompt "$(cat skills/react-architecture/SKILL.md)"
+```
+
+<v-click>
+
+```text
+Refactor the files in the current working directory in place so they
+satisfy the architecture standards from your instructions.
+Preserve behavior — behavior.test.tsx must keep passing
+and MUST NOT be modified.
+```
+
+</v-click>
+
+<!--
+Headless Claude, one call per fixture. Here the skill goes in as a system prompt on purpose, so every run gets the same bytes. In normal use it arrives much later, as a message: more on that in the starter. The apply run happens in a sandbox and is graded by tsc, the behaviour test, the hard caps, and a judge model for the composition rules. The runner restores the test file first, so the model cannot edit the test and grade itself green.
+-->
+
+---
 layout: code
 ---
 
@@ -107,7 +269,7 @@ $
 ```
 
 <!--
-June/July. I removed the skill's content and the tests stayed green. The eval checked that the code was refactored at all, not that it followed my standard. Commit dcad7cd: "an empty SKILL.md still went green."
+10 July. My first version checked "was the code refactored at all", not "did it follow my standard". I emptied the skill and it stayed green. Commit dcad7cd: "an empty SKILL.md still went green."
 -->
 
 ---
@@ -118,6 +280,44 @@ layout: media
 
 <!--
 Pause. This is why the talk exists.
+-->
+
+---
+layout: bullets
+---
+
+# So I stopped gating and started <u>measuring</u>
+
+<v-clicks>
+
+- A judge scoring 0–100: anywhere from 5 to 97 on the same work
+- Pass/fail: flips on every run near the bar
+- Rates instead: five runs, held against a saved baseline
+- Six commits to the skill. Seventy to the exam.
+
+</v-clicks>
+
+<!--
+1 July: the 0-100 judge goes (8ed052b). 10 July: the whole first harness is deleted (968212f). Rebuilt by 31 July. A hard threshold on something random cannot be stable. A rate you compare against yesterday's rate can.
+-->
+
+---
+layout: bullets
+---
+
+# What the exam <u>said</u>
+
+<v-clicks>
+
+- Spots the composition problem: 91% with the skill, 77% without
+- Rewrites it into compound components: 20 of 25 runs
+- Delete one rule from the skill: that check drops from 5/5 to 0/5
+- Today: 177 of 185 findings, 121 of 125 refactors
+
+</v-clicks>
+
+<!--
+Sources in dipsaus-ai: tests/eval/README.md "The A/B answer" (3 August), tests/eval/baseline (12 August), DIP-2.11 notes for the delete-a-rule check (24 July). The third line is the one I like most: it proves the skill is actually read. Honest rows: state detection dips with the skill (88% against 93%), and the hard multi-file fixtures pass less often with it (50% against 70%).
 -->
 
 ---
@@ -386,40 +586,6 @@ layout: statement
 
 <!--
 82 paired tasks, about 240 trials. In total it cost 11.6% more, because of one outlier task. Irony: my own setup runs a caveman-style hook, and it leaked into my eval's control arm.
--->
-
----
-layout: bullets
----
-
-# Taste it next to the same dish <u>without</u> the card
-
-<v-clicks>
-
-- Same task, with and without the skill
-- Five runs each
-- One run is an anecdote. Five is a rate.
-
-</v-clicks>
-
-<!--
-The A/B harness: the skill arm against a neutral control prompt with the same format. The control "was harder to write than the skill". The judge never sees which arm it grades.
--->
-
----
-layout: statement
----
-
-# Compound-component refactors: <u>0 of 25</u> without the skill, 20 of 25 with it.
-
-<v-click>
-
-Six changes to the recipe. Seventy to the tasting.
-
-</v-click>
-
-<!--
-Clean A/B, 3 August. "Not rarely. Never. That gap is why the skill exists." Honest rows: hard tier 50% against 70%, state.colocate 2/5 in both arms.
 -->
 
 ---
