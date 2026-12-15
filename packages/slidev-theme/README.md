@@ -94,6 +94,8 @@ Set with `layout:` in a slide's frontmatter.
 
 Wrap the key word of a title in `<u>` to underline it in the accent color.
 
+Titles use the text color, never the accent, so a title never sits on a background of the same hue. The accent marks underlines, bullet markers and links. In a code block with highlight steps, the lines outside the current step turn the muted color (9.85:1 dark, 6.92:1 light) instead of Slidev's 30% opacity, which fell below 4.5:1.
+
 ## Transitions
 
 Only these are documented, per the Motion section of the guide:
