@@ -143,21 +143,60 @@ This is a real test fixture from my eval, trimmed: composition/variant-compound/
 layout: code
 ---
 
-# What I want <u>back</u>
+# Corporate wants a <u>third</u> card
 
-```tsx
-<MetricCard.Kpi label="Orders today" value={132} delta={-4} />
-<MetricCard.Trend label="Weekly sales" value={4800} points={[3, 5, 8]} />
+```tsx {1|2|3-5|all}
+variant: "kpi" | "trend" | "target";   // one more shape
+target?: number;                       // one more prop only it uses
+if (variant === "target") {            // one more branch
+  return <section className="metric-card--target">…</section>;
+}
 ```
 
 <v-click>
 
-No `variant` prop left. A third shape touches nothing that exists.
+Every new card makes the old ones riskier.
 
 </v-click>
 
 <!--
-The caller picks the shape; no prop selects it. This is the API the model produced with my skill, on 3 August. The second bullet is the judge's own wording: "Adding a third shape needs zero edits to Kpi or Trend code paths."
+The same twist as my compound components talk: "Corporate wants you to add a new feature." Each request grows the union, adds a prop the other shapes ignore, and adds a branch you have to retest for every card that already works.
+-->
+
+---
+layout: code
+---
+
+# How I want it <u>written</u>
+
+```tsx {1-5|7-11|all}
+<MetricCard>
+  <MetricCard.Label>Orders today</MetricCard.Label>
+  <MetricCard.Value>132</MetricCard.Value>
+  <MetricCard.Delta value={-4} />
+</MetricCard>
+
+<MetricCard>
+  <MetricCard.Label>Monthly revenue</MetricCard.Label>
+  <MetricCard.Value>€ 48k</MetricCard.Value>
+  <MetricCard.Target value={60000} />
+</MetricCard>
+```
+
+<v-click>
+
+No prop decides what renders. The caller composes it.
+
+</v-click>
+
+<v-click>
+
+The third card is a new part, not a new branch.
+
+</v-click>
+
+<!--
+This is my opinion, not the model's output: the parent owns the shell, every region is a child, and a variation is a different composition of the same parts. Same idea as the Card in my compound components talk: CardHeader with Badge and Image, CardContent with title and children. Nothing existing changes when Target is added. With the skill the model got most of the way: on 3 August it split the card into MetricCard.Kpi and MetricCard.Trend, which the judge passed. That is the point of the next slides: how close does it get, and how do I know?
 -->
 
 ---
