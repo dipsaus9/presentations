@@ -88,11 +88,11 @@ In px on the 1920 wide canvas (`styles/tokens.css`): title 96, heading 72, body 
 Set with `layout:` in a slide's frontmatter.
 
 - `title`: the talk title and a subtitle, centered vertically.
-- `statement`: one big sentence.
+- `statement`: one big sentence. A paragraph under it is a subtitle: `--size-subtitle` (56px), regular, in the muted color. A second line that must land as hard as the first is an `##`.
 - `bullets`: a heading and at most six bullets.
 - `code`: a heading and a code block, with highlight steps.
 - `media`: an image or video with a caption.
-- `split`: a heading and short text on the left, an image on the right behind a slanted edge. Frontmatter: `image` (path) and `imageAlt` (required with an image), `logo` (optional path, shown bottom-left).
+- `split`: a heading and short text on the left, an image on the right behind a slanted edge. Frontmatter: `image` (path) and `imageAlt` (required with an image), `logo` (optional path, shown bottom-left). The paragraph right under the heading is a subtitle, styled as in `statement`.
 
 Wrap the key word of a title in `<u>` to underline it in the accent color.
 

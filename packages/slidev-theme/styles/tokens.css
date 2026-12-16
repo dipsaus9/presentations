@@ -37,6 +37,7 @@ html.dark {
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --size-title: 96px;
   --size-heading: 72px;
+  --size-subtitle: 56px;
   --size-body: 40px;
   --size-code: 28px;
   --size-small: 24px;
