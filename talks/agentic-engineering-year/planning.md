@@ -568,3 +568,4 @@ Every asset the deck uses is local: images, GIF and favicon in `assets/`, fonts 
 - 2026-12-16: the Thank you illustration is now "showing, not paper": an experienced cook's hand guiding a young cook's hand on a pan (orange), a recipe card forgotten on the counter. It closes the loop with the opening at 16. Prompt in media.md.
 - 2026-12-16: `illustration-thank-you.jpg` is in (option 1, showing not paper). Recount: the deck has 57 slides.
 - 2026-12-16: the slides now say the maintainer was an assistant cook at 16 (their own edit); earlier entries in this file that say 18 are history.
+- 2026-12-16: all speaker notes removed at the maintainer's request; they will write their own. The old notes stay in the git history (PR #45, commit 40223c7).
