@@ -6,7 +6,7 @@ Every image the deck still needs. Each one has a placeholder SVG in `assets/` wi
 
 Done (2026-12-16). Generated with Gemini as pen sketches on the deck background (#0f172a), one orange object each: `illustration-kitchen-pass.jpg` (title), `illustration-confused-cook.jpg` (the temp cook) and `illustration-calm-brigade.jpg` (the close). The prompts are in `planning.md`.
 
-Done (2026-12-16): `illustration-thank-you.jpg` for the Thank you slide, option 1 "showing, not paper": an experienced cook's hand guiding a young cook's hand on an orange pan, a recipe card forgotten on the counter. It closes the loop with the opening at 18.
+Done (2026-12-16): `illustration-thank-you.jpg` for the Thank you slide, option 1 "showing, not paper": an experienced cook's hand guiding a young cook's hand on an orange pan, a recipe card forgotten on the counter. It closes the loop with the opening at 16.
 
 ## Photo
 

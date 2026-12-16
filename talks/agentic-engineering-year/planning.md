@@ -565,5 +565,6 @@ Every asset the deck uses is local: images, GIF and favicon in `assets/`, fonts 
 - 2026-12-16: new slide 49 "Introducing dipo." with "My orchestrator: code runs the pass, models cook and taste." between "How it can work better" and the four design screens. The deck has 57 slides.
 - 2026-12-16: "Try this tomorrow" bullets shortened to five short lines (ticket, one example, stop and ask, someone else tastes, code); the detail stays in the notes.
 - 2026-12-16: the Thank you slide gets no Linktree QR this time. In its place an illustration that bookends the title: the same pass after service, empty rail, lamp off, every ticket done on the spike (orange). Placeholder `illustration-thank-you.svg`; the prompt is in media.md.
-- 2026-12-16: the Thank you illustration is now "showing, not paper": an experienced cook's hand guiding a young cook's hand on a pan (orange), a recipe card forgotten on the counter. It closes the loop with the opening at 18. Prompt in media.md.
+- 2026-12-16: the Thank you illustration is now "showing, not paper": an experienced cook's hand guiding a young cook's hand on a pan (orange), a recipe card forgotten on the counter. It closes the loop with the opening at 16. Prompt in media.md.
 - 2026-12-16: `illustration-thank-you.jpg` is in (option 1, showing not paper). Recount: the deck has 57 slides.
+- 2026-12-16: the slides now say the maintainer was an assistant cook at 16 (their own edit); earlier entries in this file that say 18 are history.
