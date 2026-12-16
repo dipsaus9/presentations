@@ -1,7 +1,11 @@
 # Media credits
 
-| File                    | Source                                                            | License                           |
-| ----------------------- | ----------------------------------------------------------------- | --------------------------------- |
-| `slaydoku-*.png`        | Screenshots of slaydoku.nl, 2026-12-15, by the maintainer's agent | Own work (slaydoku is MIT)        |
-| `slaydoku-og-image.png` | `public/og-image.png` in github.com/dipsaus9/slaydoku             | Own work (MIT)                    |
-| `*.svg` placeholders    | Generated for this deck                                           | Own work; replace before the talk |
+| File                       | Source                                                                                                                                               | License                                                    |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| `slaydoku-*.png`           | Screenshots of slaydoku.nl, 2026-12-15, by the maintainer's agent                                                                                    | Own work (slaydoku is MIT)                                 |
+| `slaydoku-og-image.png`    | `public/og-image.png` in github.com/dipsaus9/slaydoku                                                                                                | Own work (MIT)                                             |
+| `dipo-*.png`               | Screenshots of the dipo TUI v2 design (`docs/design/tui-v2/designs/dipo-ux-spec.html` in dipsaus-orchestrator, 6 November 2026), taken 2026-12-15    | Own work                                                   |
+| `gif-false.gif`            | [GIPHY, The Office](https://giphy.com/gifs/lie-dwight-false-98maV70oAqIZtEYqB4)                                                                      | Copyrighted clip (NBC), used as a reaction GIF with credit |
+| `gif-conspiracy-board.gif` | [GIPHY, It's Always Sunny in Philadelphia](https://giphy.com/gifs/its-always-sunny-in-philadelphia-charlie-day-rR0jTsej7AfKM), subtitles cropped off | Copyrighted clip (FX), used as a reaction GIF with credit  |
+| `illustration-*.jpg`       | Generated with Google Gemini from the maintainer's prompts, 2026-12-16                                                                               | Own use; AI-generated                                      |
+| `*.svg` placeholders       | Generated for this deck                                                                                                                              | Own work; replace before the talk                          |

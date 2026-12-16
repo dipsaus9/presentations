@@ -36,6 +36,13 @@ defineProps<{
 .split-text :deep(h1) {
   margin-bottom: 40px;
 }
+/* The paragraph right under the title is its subtitle, styled as in the statement layout. */
+.split-text :deep(h1 + p) {
+  font-size: var(--size-subtitle);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--color-muted);
+}
 .split-text :deep(ul) {
   list-style: disc;
   padding-left: 40px;

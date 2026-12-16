@@ -2,80 +2,105 @@
 theme: "@presentations/slidev-theme-base"
 title: You can't put a career in a SKILL.md
 colorSchema: dark
+favicon: /favicon.svg
 canvasWidth: 1920
 fonts:
   provider: none
   sans: Inter
   mono: JetBrains Mono
 layout: split
-image: /illustration-kitchen-pass.svg
-imageAlt: A head chef at the pass, a line of temp cooks behind the counter
+image: /illustration-kitchen-pass.jpg
+imageAlt: "The pass of a kitchen: tickets on the rail, a heat lamp, one finished plate waiting"
 ---
 
 # You can't put a career in a <u>SKILL.md</u>
 
-What a year of AI agents taught a former kitchen assistant
-
-<!--
-Introduce yourself in one line. Promise: under the hood, real logs, real failures, and one kitchen.
--->
-
----
-layout: media
----
-
-<img src="/illustration-busy-kitchen.svg" alt="A busy kitchen, tickets piling up on the rail" />
-
-<!--
-No words yet. Let the picture land. A Friday night in a kitchen: tickets piling up.
--->
-
----
-layout: media
----
-
-<img src="/illustration-confused-cook.svg" alt="A temp cook puzzling over a recipe card" />
-
-<!--
-Tonight there is a temp cook. Talented, fast, has read every cookbook. But not your recipe card.
--->
-
----
-layout: media
----
-
-<img src="/illustration-wrong-dish.svg" alt="A cook proudly serves an odd dish while the chef facepalms" />
-
-<!--
-The card wasn't precise enough, so the cook filled it in their own way. Proud of it, too.
--->
+What a year of AI agents taught me
 
 ---
 layout: statement
 ---
 
-# You can't put a career in a <u>recipe card</u>.
+# What is a <u>skill</u>? Let's go to a kitchen.
 
-<!--
-That is this talk in one sentence. Today: why, what I tried for a year, and what worked.
--->
+<v-click>
+
+At 16 I was an assistant cook.
+
+</v-click>
 
 ---
 layout: split
-image: /photo-about-me.svg
-imageAlt: The speaker on stage
+image: /illustration-confused-cook.jpg
+imageAlt: Over the shoulder of a cook holding a recipe card above the worktop
 ---
 
-# About me
+# The <u>temp</u> cook
 
-- Frontend developer at Divotion
-- Speaker
-- Cooking
-- Once: assistant cook in a sauna kitchen, at 18
+<v-clicks>
 
-<!--
-At 18 I worked in a sauna kitchen. Recipes came on paper, but you learned by someone showing you. Keep that in mind: paper versus showing comes back.
--->
+- Read every cookbook: **trained on everything**
+- Never doubts: **always confident**
+- Forgets the shift: **no memory between sessions**
+
+</v-clicks>
+
+---
+layout: statement
+---
+
+# The temp cook is your <u>agent</u>.
+
+<v-click>
+
+A model that can use tools, in a loop.
+
+</v-click>
+
+---
+layout: bullets
+---
+
+# The cook works in a <u>loop</u>
+
+<AgentLoop />
+
+---
+layout: bullets
+---
+
+# What the cook sees, in <u>order</u>
+
+<ContextTimeline />
+
+---
+layout: bullets
+---
+
+# Your recipe card comes <u>late</u>
+
+<LateCard />
+
+---
+layout: code
+---
+
+# The cook only sees <u>this</u> line
+
+```md {2-5|7-12}
+---
+name: bearnaise
+description: >
+  Makes béarnaise sauce. Use when a ticket asks
+  for béarnaise or for a steak with sauce.
+---
+
+# Béarnaise
+1. Reduce shallot, tarragon and vinegar to two spoons.
+2. Whisk in the yolks over low heat. Never let it boil.
+3. Add the warm butter slowly. Too fast and it splits.
+4. Taste: salt, lemon. Show the chef before it goes out.
+```
 
 ---
 layout: statement
@@ -89,15 +114,52 @@ Or does it just feel like it?
 
 </v-click>
 
-<!--
-Ask the room: hands up who wrote a SKILL.md, CLAUDE.md or cursor rules. Keep your hand up if you measured whether it changed the output. Expect few hands.
--->
+---
+layout: code
+---
+
+# A skill everybody <u>copied</u>
+
+```md {1-2|4-5|7-8|all}
+Respond terse like smart caveman.
+All technical substance stay. Only fluff die.
+
+- Drop: articles, filler, pleasantries, hedging
+- Fragments OK. Short synonyms. Code unchanged.
+
+Not: "Sure! I'd be happy to help you with that."
+Yes: "Bug in auth middleware. Fix:"
+```
+
+---
+layout: statement
+---
+
+# Caveman: <u>65%</u> fewer tokens!
+
+---
+layout: media
+---
+
+<img src="/gif-false.gif" alt="Meme: Dwight Schrute saying FALSE" style="width: 1280px; max-width: none; max-height: none" />
+
+---
+layout: statement
+---
+
+# JetBrains measured <u>8.5%</u>.
+
+<v-click>
+
+And I couldn't tell either.
+
+</v-click>
 
 ---
 layout: bullets
 ---
 
-# I know what good React <u>looks</u> like
+# I should know what good React <u>looks</u> like
 
 <v-clicks>
 
@@ -107,9 +169,20 @@ layout: bullets
 
 </v-clicks>
 
-<!--
-The assumption, June 2026. Blog part 2: "I should know what good React looks like, which is the only reason I can be the examiner at all." I wrote about compound components in 2024 ("Breaking up is hard to do"). If I can mark it by hand, I can hand it to a model. That was the bet.
--->
+---
+layout: bullets
+---
+
+# Step 1: Claude <u>interviewed</u> me
+
+<v-clicks>
+
+- An interview skill, one question at a time
+- What do I flag in review, and why?
+- I brought the patterns, Claude wrote them out
+- I pushed back until each example read like my review
+
+</v-clicks>
 
 ---
 layout: code
@@ -117,93 +190,38 @@ layout: code
 
 # A review comment I keep <u>writing</u>
 
-```tsx {1-2|5-8|all}
-<MetricCard variant="kpi" label="Orders today" value={132} delta={-4} />
-<MetricCard variant="trend" label="Weekly sales" value={4800} points={[3, 5, 8]} />
-
-function MetricCard({ variant, label, value, delta, points }: Props) {
-  if (variant === "kpi") {
-    return <section className="metric-card--kpi">…</section>;
-  }
-  return <section className="metric-card--trend">…</section>;
+```tsx {2-4|9-12|all}
+export function DashboardPanel({
+  title, subtitle, bodyText, footerNote,
+  showHeader, showFooter, collapsible, density,
+  onToggleCollapse,
+}: Props) {
+  const [collapsed, setCollapsed] = useState(false);
+  …
+  return (
+    <section className={`panel panel--${density}`}>
+      {showHeader && <header>…</header>}
+      {!collapsed && <p className="panel-body">{bodyText}</p>}
+      {showFooter && !collapsed && <footer>…</footer>}
+    </section>
+  );
 }
 ```
 
 <v-click>
 
-One prop decides what renders. Make it a compound component.
+Flags decide what renders. Make it a compound component.
 
 </v-click>
-
-<!--
-This is a real test fixture from my eval, trimmed: composition/variant-compound/Bad.tsx. Every new shape adds another branch, and callers pass props half the shapes ignore: delta only matters for kpi, points only for trend. Everybody here has seen this card. I have written this exact review comment a hundred times.
--->
-
----
-layout: code
----
-
-# Corporate wants a <u>third</u> card
-
-```tsx {1|2|3-5|all}
-variant: "kpi" | "trend" | "target";   // one more shape
-target?: number;                       // one more prop only it uses
-if (variant === "target") {            // one more branch
-  return <section className="metric-card--target">…</section>;
-}
-```
-
-<v-click>
-
-Every new card makes the old ones riskier.
-
-</v-click>
-
-<!--
-The same twist as my compound components talk: "Corporate wants you to add a new feature." Each request grows the union, adds a prop the other shapes ignore, and adds a branch you have to retest for every card that already works.
--->
-
----
-layout: code
----
-
-# How I want it <u>written</u>
-
-```tsx {1-5|7-11|all}
-<MetricCard>
-  <MetricCard.Label>Orders today</MetricCard.Label>
-  <MetricCard.Value>132</MetricCard.Value>
-  <MetricCard.Delta value={-4} />
-</MetricCard>
-
-<MetricCard>
-  <MetricCard.Label>Monthly revenue</MetricCard.Label>
-  <MetricCard.Value>€ 48k</MetricCard.Value>
-  <MetricCard.Target value={60000} />
-</MetricCard>
-```
-
-<v-click>
-
-No prop decides what renders. The caller composes it.
-
-</v-click>
-
-<v-click>
-
-The third card is a new part, not a new branch.
-
-</v-click>
-
-<!--
-This is my opinion, not the model's output: the parent owns the shell, every region is a child, and a variation is a different composition of the same parts. Same idea as the Card in my compound components talk: CardHeader with Badge and Image, CardContent with title and children. Nothing existing changes when Target is added. With the skill the model got most of the way: on 3 August it split the card into MetricCard.Kpi and MetricCard.Trend, which the judge passed. That is the point of the next slides: how close does it get, and how do I know?
--->
 
 ---
 layout: code
 ---
 
 # Nine props to show one <u>sentence</u>
+
+<div class="two-col">
+<div>
 
 ```tsx {all|4|2,3,5-10}
 <DashboardPanel
@@ -219,24 +237,34 @@ layout: code
 />
 ```
 
-<!--
-Second fixture: composition/dashboard-panel, the real Demo.tsx. The component takes title, subtitle, body, footer, three show/hide flags, a density and a callback, and keeps its own collapsed state. This is the compact caller: one sentence of content, eight props to switch the rest off. Every new region means a new flag on every caller.
--->
+</div>
+<div v-click="1">
+  <p class="preview-label">What the user sees</p>
+  <PanelPreview compact />
+</div>
+</div>
 
 ---
 layout: code
 ---
 
-# The caller <u>composes</u> the panel
+# How I want it <u>written</u>
 
-```tsx {1-8|10-12|all}
+<div class="two-col wide-code">
+<div>
+
+```tsx {1-12|14-16|all}
 <Panel onToggleCollapse={setStatus}>
   <Panel.Header>
     <Panel.Title>Open orders</Panel.Title>
     <Panel.Subtitle>Updated every minute</Panel.Subtitle>
     <Panel.CollapseButton />
   </Panel.Header>
-  <Panel.Body>14 orders waiting for picking.</Panel.Body>
+  <Panel.Body>14 orders to pick.</Panel.Body>
+  <Panel.Footer>
+    Utrecht DC
+    <Button onClick={pick}>Start picking</Button>
+  </Panel.Footer>
 </Panel>
 
 <Panel>
@@ -244,89 +272,54 @@ layout: code
 </Panel>
 ```
 
+</div>
+<div class="preview-stack">
+  <PanelPreview />
+  <div v-click="1"><PanelPreview compact /></div>
+  <p v-click="2" class="side-note">No prop decides what renders. The caller composes it.<br />Need a button in the footer? Put one in the footer.</p>
+</div>
+</div>
+
+---
+layout: statement
+---
+
+# The cook has seen plenty of React.<br />Including <u>that panel</u>.
+
 <v-click>
 
-No header? Don't write one. No flag needed.
+What they haven't seen is my review comments. Those go in the skill.
 
 </v-click>
-
-<!--
-My version. The full panel and the compact panel are the same parts, composed differently. showHeader, showFooter and density are gone: what is not written does not render. The footer is left out here for space; it is one more part. Only the collapse behaviour is shared, and that lives in the parent.
--->
 
 ---
 layout: code
 ---
 
-# Only the <u>state</u> is shared
+# 20 rules, four <u>families</u>
 
-```tsx {1-2|3-6|7-11|13-16}
-function Panel({ children, onToggleCollapse }: PanelProps) {
-  const [collapsed, setCollapsed] = useState(false);
-  const toggle = () => {
-    setCollapsed(!collapsed);
-    onToggleCollapse?.(!collapsed);
-  };
-  return (
-    <PanelContext value={{ collapsed, toggle }}>
-      <section className="panel">{children}</section>
-    </PanelContext>
-  );
-}
-
-function PanelBody({ children }: PropsWithChildren) {
-  const { collapsed } = usePanel();
-  return collapsed ? null : <p className="panel-body">{children}</p>;
-}
+```text {1|2|3|4|all}
+srp.*       one job per component: ≤ 150 lines, 5 hooks, 6 props
+boundary.*  features stay out of each other's internals
+comp.*      regions as slots, no config soup, no variant switch
+state.*     no fetching in effects, no derived state, colocate
 ```
 
-<!--
-Same recipe as the Tabs in my compound components talk: the parent owns the state, puts it in context, and each part reads only what it needs through a hook that throws outside a Panel. CollapseButton calls toggle, Body hides itself when collapsed. That is state, not configuration: the caller never passes a flag for it.
--->
+<v-click>
+
+156 lines. Every rule has an id.
+
+</v-click>
 
 ---
 layout: bullets
 ---
 
-# Step 1: Claude <u>interviewed</u> me
+# Taste before you write the <u>recipe</u>.
 
-<v-clicks>
+<p class="side-note" style="margin-top: 8px">Anthropic: "Create evaluations BEFORE writing extensive documentation."</p>
 
-- An interview skill, one question at a time
-- I brought the patterns, Claude wrote them out
-- I pushed back until each example read like my review
-- 156 lines, 20 rules
-
-</v-clicks>
-
-<!--
-I did not sit down and write it. A grill-me style interview: Claude asks, I answer, Claude drafts, I correct. Several rounds. I cut a whole "low" severity tier: every rule in it was one I would never raise in a real review, and a standard with optional advice teaches the model that some instructions are optional.
--->
-
----
-layout: code
----
-
-# My review comment, as a <u>rule</u>
-
-```md {3|4-6|7}
-### 2. Compound components & composition
-
-- **Variant switching**: report `comp.variant-compound` only when
-  an enum-like discriminator prop (`variant="kpi" | "trend"`)
-  selects between distinct shapes of a component reused in
-  2+ shapes; the fix is one compound part-set per shape. **[med]**
-```
-
-<v-click>
-
-"Does too much" is an opinion. `comp.variant-compound` on `Bad.tsx` is a claim you can score.
-
-</v-click>
-
-<!--
-Straight from skills/react-architecture/SKILL.md, re-wrapped for the slide. Every rule has a stable id in four families: srp, boundary, comp, state. The ids are what made everything after this measurable. Hard caps too: 150 lines, 5 hooks, 6 props, 2 effects, JSX depth 5.
--->
+<EvalFirst />
 
 ---
 layout: code
@@ -334,96 +327,59 @@ layout: code
 
 # Step 2: an <u>exam</u> for the skill
 
-```text {1|2-4|5|6|all}
-fixtures/composition/variant-compound/
-├── Bad.tsx            the component I would flag
-├── Demo.tsx           how it is used today
-├── behavior.test.tsx  what it must keep doing
-├── expected.json      my answer key
-└── Good.tsx           clean code: must stay silent
-```
+<ExamDiagram />
 
-<v-click>
-
-25 of these. Every one is a review I have written for real.
-
-</v-click>
-
-<!--
-Three checks per fixture. Review: find every violation in Bad.tsx. Precision: report nothing in Good.tsx, because a skill that shouts at clean code is its own failure. Apply: refactor Bad.tsx so the behaviour test still passes and the result looks like what I would write. The model never sees Good.tsx. Five runs per fixture: one run is an anecdote, five is a rate.
--->
-
----
-layout: code
----
-
-# Step 3: the <u>prompts</u>
-
-```bash
-claude -p --model claude-sonnet-5 \
-  --append-system-prompt "$(cat skills/react-architecture/SKILL.md)"
-```
-
-<v-click>
-
-```text
-Refactor the files in the current working directory in place so they
-satisfy the architecture standards from your instructions.
-Preserve behavior — behavior.test.tsx must keep passing
-and MUST NOT be modified.
-```
-
-</v-click>
-
-<!--
-Headless Claude, one call per fixture. Here the skill goes in as a system prompt on purpose, so every run gets the same bytes. In normal use it arrives much later, as a message: more on that in the starter. The apply run happens in a sandbox and is graded by tsc, the behaviour test, the hard caps, and a judge model for the composition rules. The runner restores the test file first, so the model cannot edit the test and grade itself green.
--->
-
----
-layout: code
----
-
-# My tests passed with an <u>empty</u> skill
-
-```bash {1-2|4}
-$ cat skills/react-architecture/SKILL.md
-$
-
-✓ react-architecture eval passed
-```
-
-<!--
-10 July. My first version checked "was the code refactored at all", not "did it follow my standard". I emptied the skill and it stayed green. Commit dcad7cd: "an empty SKILL.md still went green."
--->
-
----
-layout: media
----
-
-<img src="/gif-this-is-fine.svg" alt="Meme: the 'This is fine' dog in a burning room" />
-
-<!--
-Pause. This is why the talk exists.
--->
+<p v-click="4" class="side-note">25 of these. Every one is a review I have written for real.</p>
 
 ---
 layout: bullets
 ---
 
-# So I stopped gating and started <u>measuring</u>
+# How I <u>measured</u>
 
-<v-clicks>
+<MeasureSetup />
 
-- A judge scoring 0–100: anywhere from 5 to 97 on the same work
-- Pass/fail: flips on every run near the bar
-- Rates instead: five runs, held against a saved baseline
-- Six commits to the skill. Seventy to the exam.
+<p v-click class="side-note" style="margin-top: 48px; font-size: 36px; font-weight: 700">Same fixtures, same checks. The only difference is what I wrote.</p>
 
-</v-clicks>
+---
+layout: code
+---
 
-<!--
-1 July: the 0-100 judge goes (8ed052b). 10 July: the whole first harness is deleted (968212f). Rebuilt by 31 July. A hard threshold on something random cannot be stable. A rate you compare against yesterday's rate can.
--->
+# Not every flag is <u>soup</u>
+
+```tsx {all|5-7|all}
+export function InlineAlert({ message, dismissible, onDismiss }: Props) {
+  return (
+    <div role="alert" className="inline-alert">
+      <p>{message}</p>
+      {dismissible && (
+        <button aria-label="Dismiss" onClick={onDismiss}>×</button>
+      )}
+    </div>
+  );
+}
+```
+
+<v-click>
+
+A flag, and still fine. Any finding here is a false positive.
+
+</v-click>
+
+<v-click>
+
+It goes to the model alone, in its own call.
+
+</v-click>
+
+---
+layout: media
+class: tight
+---
+
+<img src="/gif-conspiracy-board.gif" alt="Meme: Charlie from It's Always Sunny in Philadelphia, frantic in front of a wall of papers connected with red string" style="width: 1100px; max-width: none; max-height: none" />
+
+<span class="caption">Me, explaining how I measured one SKILL.md</span>
 
 ---
 layout: bullets
@@ -431,18 +387,7 @@ layout: bullets
 
 # What the exam <u>said</u>
 
-<v-clicks>
-
-- Spots the composition problem: 91% with the skill, 77% without
-- Rewrites it into compound components: 20 of 25 runs
-- Delete one rule from the skill: that check drops from 5/5 to 0/5
-- Today: 177 of 185 findings, 121 of 125 refactors
-
-</v-clicks>
-
-<!--
-Sources in dipsaus-ai: tests/eval/README.md "The A/B answer" (3 August), tests/eval/baseline (12 August), DIP-2.11 notes for the delete-a-rule check (24 July). The third line is the one I like most: it proves the skill is actually read. Honest rows: state detection dips with the skill (88% against 93%), and the hard multi-file fixtures pass less often with it (50% against 70%).
--->
+<ExamResults />
 
 ---
 layout: code
@@ -455,379 +400,157 @@ This is show/hide flag logic just relocated behind
 context instead of props — same soup, moved bowl.
 ```
 
+<GateChecklist />
+
+---
+layout: bullets
+---
+
+# The skill works, for what you can <u>write down</u>
+
+<SkillVerdict />
+
+---
+layout: bullets
+---
+
+# What doesn't fit in a <u>recipe</u>
+
+<RecipeGaps />
+
+<p v-click="4" class="side-note" style="margin-top: 28px; font-size: 36px; font-weight: 700">These are the calls I make in every review. None of them are in the file.</p>
+
+---
+layout: statement
+---
+
+# One skill wasn't <u>enough</u>.
+
 <v-click>
 
-tsc green. Tests green. Caps green. Only the judge said no.
+I needed skills for the whole job: planning, building and reviewing.
 
 </v-click>
 
-<!--
-The dashboard panel, skill arm, 3 August, run 5. The model built Header, Subtitle, Body and Footer, then moved density into context and let Subtitle hide itself when density was compact. Every mechanical gate passed. The judge, a second model with my rubric, caught it in one sentence. Honest detail: that was one judge vote; the other two timed out. The other four runs passed. The judge also objected to Body hiding itself when collapsed; there I disagree, that is shared state, the same as a tab panel. Grading taste needs a taster, and the taster needs a rubric you agree with.
--->
-
 ---
-layout: center
+layout: bullets
 ---
 
-<Menu />
+# Not a recipe. How to <u>read</u> one.
 
-<!--
-Tonight's menu. Starter: the temp cook, what an agent is. Main: you are the head chef, tasting. Dessert: 300 dishes, when it has to scale.
--->
+<ProcessFlow />
 
----
-layout: center
----
-
-<Menu :active="1" />
-
-<!--
-Starter: the temp cook.
--->
-
----
-layout: split
-image: /illustration-confused-cook.svg
-imageAlt: A temp cook puzzling over a recipe card
----
-
-# The <u>temp</u> cook
-
-<v-clicks>
-
-- Read every cookbook in the world
-- Cooks fast, never doubts
-- Forgets everything after the shift
-
-</v-clicks>
-
-<!--
-The model learned from everybody, so it cooks the average. Quick, confident, no memory between sessions. That is a temp cook.
--->
+<p v-click="5" class="side-note" style="font-size: 40px; font-weight: 700">This is <u>orchestration</u>: one agent directing the others.</p>
 
 ---
 layout: bullets
 ---
 
-# An agent is a model in a <u>loop</u>
+# Why write the process <u>down</u>
 
 <v-clicks>
 
-- Read the ticket
-- Pick a tool: read, edit, run
-- Look at the result
-- Repeat until it _thinks_ it's done
+- Nobody plans, cooks and approves their own plate: **separate roles**
+- Refinement before cooking: **an interview, one question at a time**
+- Tickets a cook can follow without me: **small stories in the repo**
+- Several cooks at once: **declared files, no collisions**
+- The same process every run: **written once, as skills**
 
 </v-clicks>
-
-<!--
-Anthropic's definition: "LLMs using tools based on environmental feedback in a loop." The loop ends when the model answers without a tool call. Not when the work is right: when the model thinks it is done.
--->
-
----
-layout: bullets
----
-
-# What the cook sees, in <u>order</u>
-
-<v-clicks>
-
-- House rules on the wall: **system prompt**
-- The tools
-- A note at the start of the shift: **CLAUDE.md**
-- Your order: **the prompt**
-- The recipe index: **skill names**
-- The recipe card, only when pulled: **the skill**
-
-</v-clicks>
-
-<!--
-Order from Claude Code's docs: system prompt and tools first, then CLAUDE.md as a user message, then the conversation. CLAUDE.md is "context, not enforced configuration". Before a skill is used, the model sees only its name and description. Stable things go first because of the prompt cache.
--->
-
----
-layout: split
-image: /illustration-recipe-binder.svg
-imageAlt: A recipe binder with one card pulled out
----
-
-# A skill is <u>not</u> a system prompt
-
-<v-clicks>
-
-- Arrives mid-shift, as a message
-- Read once, never re-read
-- After a clean-up, only the top survives
-
-</v-clicks>
-
-<!--
-The body enters "as a single message" when invoked. Claude Code "does not re-read the skill file". After compaction it keeps the first 5,000 tokens per skill, 25,000 in total. Docs: "put the most important instructions near the top".
--->
 
 ---
 layout: code
 ---
 
-# The cook only sees <u>this</u> line
+# A ticket the cook can't <u>misread</u>
 
-```yaml {3-5}
+<div class="two-col">
+<div>
+
+```md {3|4-6|8|10-12|all}
 ---
-name: react-architecture
-description: >
-  Reviews or refactors React/TypeScript components
-  against strict architecture standards
+id: DIP-11.1
+title: 'Config schema: remove worktree.enabled'
+references:
+  - src/workflow/schema.ts
+  - tests/unit/workflow-schema.test.ts
 ---
-# (156 lines the cook hasn't read yet)
+Branch: DIP-11.1/config-drop-worktree-enabled
+
+## Acceptance Criteria
+- [x] #1 The schema has no worktree.enabled
+- [x] #2 A config that still has it fails
 ```
 
-<!--
-Claude matches the task against descriptions. Vague or overlapping descriptions: the wrong skill, or none. With many skills, Claude Code drops the descriptions of the least-used ones.
--->
+</div>
+<ul class="ticket-notes">
+  <li>What to cook: <strong>the title</strong></li>
+  <li v-click="1">Which station: <strong>the files it may touch</strong></li>
+  <li v-click="2">Where it lands: <strong>its own branch</strong></li>
+  <li v-click="3">When it's done: <strong>criteria a test can check</strong></li>
+</ul>
+</div>
+
+---
+layout: statement
+---
+
+# So I put it to the <u>test</u>.
+
+<v-click>
+
+Slaydoku: a daily murder puzzle, planned with AI and cooked by agents.
+
+</v-click>
 
 ---
 layout: bullets
 ---
 
-# It <u>guesses</u> instead of asking
+# One evening of planning, one night of <u>cooking</u>
 
-<v-clicks>
+<NightTimeline />
 
-- cadeauko: three wrong guesses at the rules
-- A day of work thrown away
-- Restart from the real rules: 39 stories in one day
+---
+layout: bullets
+---
 
-</v-clicks>
+# What the cooks did while I <u>slept</u>
 
-<!--
-cadeauko, a private puzzle game built as a gift, 23 to 25 September. My words: "Everything that now has been done was incorrect… we need to start over." Optional, say "imagine": the chef says "make the sauce like yesterday". The temp cook wasn't there yesterday.
--->
+<NightStats />
+
+---
+layout: bullets
+---
+
+# By day I decide. At night they <u>cook</u>.
+
+<CommitsByHour />
 
 ---
 layout: media
+class: tight
 ---
 
-<img src="/gif-lamb-sauce.svg" alt="Meme: Gordon Ramsay asking where the lamb sauce is" />
+<img class="shot" src="/slaydoku-start-desktop.png" alt="The slaydoku start screen: a new murder mystery every day, with a Play button and today's puzzle" />
 
-<!--
-The fix: permission to stop, given before the shift. "Wait and collect your questions for the morning" changed more than any model setting.
--->
-
----
-layout: split
-image: /illustration-cold-room-lock.svg
-imageAlt: A sign on a cold-room door, and a lock
----
-
-# A sign is a request. A lock is a <u>rule</u>.
-
-<v-clicks>
-
-- "Don't use sed -i": refused 38 of 53 times
-- Prompt grew 3.7 KB → 8.7 KB in 6 days
-- Text is for intent. Code is for limits.
-
-</v-clicks>
-
-<!--
-dipo's first 86 runs: sed -i was refused 72% of the time and the worker kept trying. Anthropic: "never edit .env" in CLAUDE.md "is a request, not a guarantee. A PreToolUse hook that blocks the edit is enforcement."
--->
-
----
-layout: statement
----
-
-# My guard hook blocked my <u>own</u> push to main.
-
-<v-click>
-
-The commit that removed it never reached main.
-
-</v-click>
-
-<!--
-Kitchen: my lock kept the head chef out. The last commit, "stop policing the base branch" (388f940), was pushed after PR #77 merged: it only lives on a branch.
--->
-
----
-layout: bullets
----
-
-# The worktop gets <u>wiped</u>
-
-<v-clicks>
-
-- One orchestrator chat ran 169 hours
-- Summarised again and again
-- "Status?" asked 32 times
-
-</v-clicks>
-
-<!--
-couchcade, September: one chat as the orchestrator for 7 days, 4 compactions. "Detailed instructions from early in the conversation may be lost". Fix: keep the state outside the chat.
--->
-
----
-layout: statement
----
-
-# One plate <u>shown</u> beat a page of rules: 3/5 → 5/5
-
-<!--
-Back to the sauna kitchen: paper told you what, showing told you how. One 14-line before/after example in the skill moved variant-compound from 3/5 to 5/5. Honest caveat: another fixture dropped in the same re-measure.
--->
-
----
-layout: center
----
-
-<Menu :active="2" />
-
-<!--
-Main course: you are the head chef. The head chef answers for every plate, so tasting is your job.
--->
-
----
-layout: statement
----
-
-# "Create evaluations <u>BEFORE</u> writing extensive documentation."
-
-<v-click>
-
-Anthropic. I didn't.
-
-</v-click>
-
-<!--
-From Anthropic's skill authoring best practices. I wrote the skill and the eval on the same day, 29 June, and only got a clean answer on 3 August.
--->
-
----
-layout: statement
----
-
-# Caveman: <u>65%</u> fewer tokens!
-
-<!--
-Set it up with a straight face. "A number that size stops people asking questions." I repeated that claim myself.
--->
+<span class="caption">slaydoku.nl · a new murder mystery every day</span>
 
 ---
 layout: media
+class: tight
 ---
 
-<img src="/gif-false.svg" alt="Meme: Dwight Schrute saying FALSE" />
+<img class="shot" src="/slaydoku-play-desktop.png" alt="slaydoku on desktop: a floor plan with rooms, and suspect cards with clues" />
 
-<!--
-JetBrains measured it.
--->
-
----
-layout: statement
----
-
-# JetBrains measured <u>8.5%</u>.
-
-<!--
-82 paired tasks, about 240 trials. In total it cost 11.6% more, because of one outlier task. Irony: my own setup runs a caveman-style hook, and it leaked into my eval's control arm.
--->
-
----
-layout: code
----
-
-# The cook signs off their <u>own</u> plate
-
-```md {1|2-3|4}
-Independent reviewer verdict: pass
-Correction: the line above stating a reviewer verdict
-was written prematurely, before the review gate ran.
-Round 1: block
-```
-
-<!--
-couchcade, 23 September, public repo, story CC-13.3. The real verdict was a block: a missing haptic cue. Fix: a reviewer that sees only the diff and the story. "The chef at the pass sees the plate and the ticket, not the hour it took."
--->
+<span class="caption">Place every suspect on the floor plan. Whoever was alone with the victim did it.</span>
 
 ---
 layout: media
+class: tight
 ---
 
-<img src="/gif-its-raw.svg" alt="Meme: Gordon Ramsay shouting that it's raw" />
-
-<!--
-Let it land.
--->
-
----
-layout: code
----
-
-# The timer rang, and the recipe got the <u>blame</u>
-
-```text
-composition: apply pass rate 60% (control) -> 0% (skill) — skill HURTS refactors
-state: skill HURTS detection 100% -> 75%
-```
-
-<v-click>
-
-24 of 25 runs: killed by a 480 s timeout
-
-</v-click>
-
-<!--
-25 July, first A/B run. Skill-arm refactors are bigger jobs, so the timeout killed only that arm. "I nearly published that number." Read the failure, not the count.
--->
-
----
-layout: code
----
-
-# The answer card was <u>on the plate</u>
-
-```tsx
-// Violates srp.hooks-cap: 6 hooks (> 5). Everything else within limits.
-```
-
-<v-click>
-
-In 18 fixtures.
-
-</v-click>
-
-<!--
-For weeks the eval measured whether a model can read a comment. It can, flawlessly. Also: the judge parser took the first VERDICT, so a judge that said "wait, check again" got scored on its draft.
--->
-
----
-layout: bullets
----
-
-# Every check was green. The <u>screen</u> was wrong.
-
-<v-clicks>
-
-- cadeauko showed one clue card per person
-- All data checks: green
-- Found by playing it
-
-</v-clicks>
-
-<!--
-26 September. Lesson saved as "verify what the player sees". You taste the plate, not the ingredients.
--->
-
----
-layout: center
----
-
-<Menu :active="3" />
-
-<!--
-Dessert: 300 dishes. My own words from the sauna kitchen: the busier, the harder.
--->
+<PhoneTrio />
 
 ---
 layout: statement
@@ -835,206 +558,168 @@ layout: statement
 
 # 920 commits, 488 pull requests, 355 stories in <u>24 days</u>
 
-<!--
-Three hobby projects: couchcade, cadeauko and slaydoku, 16 September to 9 October. /backlog-run with parallel workers in worktrees. I never typed code.
--->
-
 ---
-layout: media
+layout: bullets
 ---
 
-<img src="/slaydoku-play-desktop.png" alt="slaydoku on desktop: a floor plan puzzle with suspect cards" />
+# What <u>worked</u>
 
-<span class="caption">52 commits between midnight and three · slaydoku.nl</span>
+<v-clicks>
 
-<!--
-Sunday 27 September, PRs #3 to #12. Empty repo at 21:30, launch checklist at 03:34, live that day. Honest: most work happened by day.
--->
+- Planning with AI: **one interview, a whole epic**
+- Several cooks at once: **each in its own worktree**
+- Every plate tasted: **a reviewer on every story**
+- The kitchen kept going at night: **58 commits between midnight and five**
 
----
-layout: media
----
-
-<img src="/slaydoku-play-phone.png" alt="slaydoku on a phone" />
-
-<span class="caption">Same puzzle for everyone, every day · built mostly by agents</span>
-
-<!--
-Works on a phone, offline once opened, no accounts. A daily murder puzzle on a floor plan. Wordle-style sharing.
--->
+</v-clicks>
 
 ---
 layout: bullets
 ---
 
-# The head chef is the <u>bottleneck</u>
+# What didn't <u>work</u>
 
 <v-clicks>
 
-- "Merged, continue" ×27
-- "Status?" ×32
-- `/usage` checked ×53
-- Playtests done: 0 of 15
+- One chat ran the pass: **a single session for days, kept alive by compaction**
+- Chores done by the model: **git, ports and CI checks, again every run**
+- Cooks in each other's way: **one checkout, one dev server port**
+- Questions waited for the morning: **one refused git push stopped a whole night**
 
 </v-clicks>
-
-<!--
-couchcade planned 182 stories on day one; all 15 owner playtests are still To Do. About 90 single-letter decisions in one day in October, until: "explain it in full instead of asking for A and B".
--->
-
----
-layout: split
-image: /illustration-calm-brigade.svg
-imageAlt: A calm brigade kitchen with stations and a pass
----
-
-# Write the kitchen <u>down</u>
-
-<v-clicks>
-
-- A station per cook
-- A ticket per dish: small stories
-- A chef at the pass
-- If unsure: ask in the morning
-
-</v-clicks>
-
-<!--
-Planner, worker, separate reviewer that only sees plate and ticket. A Ready gate before work starts. "A model asked to continue will continue… the permission to stop has to be given in advance." This is refinement, a Definition of Ready and code review: things you already do.
--->
 
 ---
 layout: bullets
 ---
 
-# Every complaint adds a sprig of <u>parsley</u>
+# One cook runs the whole <u>pass</u>
 
-<v-clicks>
+<OrchestratorLoops />
 
-- 137k lines in 15 days
-- 47 amendments on one decision record
-- "I want to regain control of my own app"
-- New rule: delete before adding
-
-</v-clicks>
-
-<!--
-dipo, the 24 October simplification audit: "about ten times what that needs". Fixes by addition; old mechanisms were never removed. Honest coda: it grew again, to 188k lines.
--->
-
----
-layout: media
----
-
-<img src="/gif-disaster.svg" alt="Meme: Gordon Ramsay in a kitchen disaster" />
-
-<!--
-Let it land, then move to how it was fixed.
--->
+<p v-click="3" class="side-note" style="margin-top: 32px; font-size: 36px; font-weight: 700">These are facts, not decisions. Code can look them up.<br />A model works them out again, every run.</p>
 
 ---
 layout: statement
 ---
 
-# "This project is a software tool, not a <span>skill</span>.md."
+# I kept running out of <u>tokens</u>.
 
 <v-click>
 
-Text is for <u>intent</u>. Code is for <u>limits</u>.
+I checked /usage 53 times and rewrote which model does what four times.
 
 </v-click>
 
-<!--
-9 October: the last skill-driven run ended 10:57, dipo was started at 12:06 with this sentence. Anything code can know, a model should not be asked. The model fills the gaps.
--->
+---
+layout: statement
+---
+
+# I woke up to a list of <u>questions</u>.
+
+<v-click>
+
+Things the night could not decide without me.
+
+</v-click>
+
+---
+layout: statement
+---
+
+# "This project is a <u>software tool</u>, not a <span>skill</span>.md."
 
 ---
 layout: bullets
 ---
 
-# A 45 KB card versus a 5.7 KB <u>wall</u>
+# How it can work <u>better</u>
 
-<v-clicks>
+<OrchestratorPipeline />
 
-- Skill era: 45 KB of prose, read again every run
-- dipo: 5.7 KB, identical every run
-- 96% of tokens come from the cache
-
-</v-clicks>
-
-<!--
-backlog-deliver plus its references was about 45 KB. dipo's worker system prompt is 5,722 bytes and byte-identical, so it caches. Ties back to the order of the context: stable things first.
--->
+<p v-click="3" class="side-note" style="margin-top: 24px; font-size: 36px; font-weight: 700">Code decides what happens next. The model only cooks and tastes.</p>
 
 ---
-layout: bullets
+layout: statement
 ---
 
-# The ticket <u>rail</u>
+# Introducing <u>dipo</u>.
 
-<v-clicks>
+<v-click>
 
-- "Status?" in chat → a desk
-- Dead worker → parked, with a reason
-- Tokens watched → a budget per story
-- Fakeable reviewer → its own box
-- Git by the model → git by code
+My orchestrator: code runs the pass, models cook and taste.
 
-</v-clicks>
-
-<!--
-80 parks, all resolved. 231 review verdicts, 34 blocked. Budget caps per tier: S, M, L. The chef no longer shouts "Status?" across the kitchen.
--->
+</v-click>
 
 ---
 layout: media
+class: tight
 ---
 
-<div class="caption">The dipo recording goes here (assets/dipo-tour.mp4), with stills as fallback.</div>
+<img class="shot" src="/dipo-desk.png" alt="dipo's Desk: a list of what needs the maintainer, setup issues first, then proposals from the AI team, with a preview and Accept or Dismiss" />
 
-<span class="caption">dipo today: desk, Ready gate, floor, retro</span>
-
-<!--
-Follow the Dutch lines in the recording script (research/results.md, section 5). Costs shown are notional CLI figures, not bills. Optional honest coda: dipo kept breaking while this talk was built.
--->
+<span class="caption">The desk · only what needs me</span>
 
 ---
-layout: split
-image: /illustration-calm-brigade.svg
-imageAlt: A calm brigade kitchen with stations and a pass
+layout: media
+class: tight
 ---
 
-# You can't put a career in a <u>recipe card</u>.
+<img class="shot" src="/dipo-floor.png" alt="dipo's Floor: the story that is running with its pipeline setup, build, review, test, merge, the story in review, and what runs next" />
 
-A junior developer doesn't get better from more documentation, but from how you work with them.
+<span class="caption">The floor · who is cooking, and how far they are</span>
 
-<!--
-Callback to the opening. You already know how: refinement, Ready, small stories, review, testing behaviour.
--->
+---
+layout: media
+class: tight
+---
+
+<img class="shot" src="/dipo-plan.png" alt="dipo's Plan room: a planning session with the planner, the conversation in the middle and the decisions and stories of this plan on the right" />
+
+<span class="caption">Refinement · a planning session, with its decisions on the side</span>
+
+---
+layout: media
+class: tight
+---
+
+<img class="shot" src="/dipo-run.png" alt="dipo's Run view: one live story with its phase, criteria, review round, token usage and budget on the left and the agent's tool calls on the right" />
+
+<span class="caption">One cook, live · every step and every token</span>
+
+---
+layout: statement
+---
+
+# More about dipo on <u>27 January</u>.
 
 ---
 layout: bullets
 ---
 
-# Try this on <u>Monday</u>
+# Try this <u>tomorrow</u>
 
 <v-clicks>
 
-- Run your skill with and without it, five times
-- Let a second agent review only the diff and the story
-- Tell your agent it may stop and ask
-- Put the rule that matters in a hook
+- Give it a **ticket**, not a chat
+- Lead with **one example**
+- Let it **stop and ask**
+- Let someone else **taste**
+- If code can know it, use **code**
 
 </v-clicks>
 
-<!--
-Each one maps to a course of the menu. All four take less than an afternoon.
--->
+---
+layout: split
+image: /illustration-calm-brigade.jpg
+imageAlt: A kitchen line seen from above, every station ready, one small recipe card left on the counter
+---
+
+# You can't put a whole career into a single <u>skill</u>.
 
 ---
 layout: split
-image: /qr-resources.svg
-imageAlt: A QR code to the speaker's Linktree
+image: /illustration-thank-you.jpg
+imageAlt: An experienced cook's hand guiding a young cook's hand on a pan, a recipe card forgotten on the counter
 ---
 
 # Thank you!
@@ -1043,6 +728,3 @@ imageAlt: A QR code to the speaker's Linktree
 - github.com/dipsaus9/dipsaus-ai
 - slaydoku.nl
 
-<!--
-Questions.
--->
